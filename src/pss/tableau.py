@@ -1,11 +1,14 @@
 """Build the Tableau dashboard: a packaged workbook (.twbx) with its data inside.
 
-The workbook is plain XML written to Tableau's published workbook schema (version 2026.1), so the
-dashboard can be rebuilt from the latest results like everything else in the project.
+The workbook is plain XML in the 2023.3 workbook format (version 18.1), which every later Tableau
+Desktop and Tableau Public opens and upgrades. Tableau Public only opens workbooks whose data is an
+extract, so each table goes in twice: as a CSV (the source) and as a Hyper extract that the workbook
+reads. The dashboard can be rebuilt from the latest results like everything else in the project.
 """
 from __future__ import annotations
 
 import logging
+import tempfile
 import uuid
 import zipfile
 from dataclasses import dataclass, field
@@ -20,7 +23,9 @@ from pss.warehouse import read_mart
 log = logging.getLogger(__name__)
 OUT = config.ROOT / "tableau"
 WORKBOOK = "price_sensitive_shoppers.twbx"
-VERSION = "26.1"
+VERSION = "18.1"
+SOURCE_BUILD = "2023.3.0 (20233.23.1017.0948)"
+EXTRACTS = "Data/Extracts"
 
 BLUE, MID, PALE, GREY, INK, SOFT = "#257de0", "#6aabf1", "#b6d5f8", "#bdbbb2", "#191919", "#666666"
 TIER_COLOURS = {"Most sensitive": BLUE, "Middle": MID, "Least sensitive": PALE}
@@ -192,21 +197,6 @@ def source_name(table: str) -> str:
     return f"federated.{table}"
 
 
-def object_id(table: str) -> str:
-    return f"{table}.csv_{uuid.uuid5(uuid.NAMESPACE_URL, 'pss/' + table).hex.upper()}"
-
-
-def metadata_xml(table: str, kinds: dict[str, str]) -> str:
-    remote = {"integer": 20, "real": 5, "string": 129, "date": 133}
-    default = {"integer": "Sum", "real": "Sum", "string": "Count", "date": "Year"}
-    return "".join(
-        f"<metadata-record class='column'><remote-name>{c}</remote-name><remote-type>{remote[k]}</remote-type>"
-        f"<local-name>[{c}]</local-name><parent-name>[{table}.csv]</parent-name><remote-alias>{c}</remote-alias>"
-        f"<ordinal>{i}</ordinal><local-type>{k}</local-type><aggregation>{default[k]}</aggregation>"
-        f"<contains-null>true</contains-null><object-id>[{object_id(table)}]</object-id></metadata-record>"
-        for i, (c, k) in enumerate(kinds.items()))
-
-
 def datasource_xml(table: str, df: pd.DataFrame) -> str:
     kinds = {c: datatype(c, df[c]) for c in df}
     raw = "".join(f"<column datatype='{k}' name='{c}' ordinal='{i}' />" for i, (c, k) in enumerate(kinds.items()))
@@ -231,15 +221,17 @@ def datasource_xml(table: str, df: pd.DataFrame) -> str:
           </named-connection>
         </named-connections>
         {relation}
-        <metadata-records>{metadata_xml(table, kinds)}</metadata-records>
       </connection>
       <aliases enabled='yes' />
       {"".join(column_xml(c, k) for c, k in kinds.items())}
-      <column caption='{table}.csv' datatype='table' name='[__tableau_internal_object_id__].[{object_id(table)}]' role='measure' type='quantitative' />
       {instance}
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <extract count='-1' enabled='true' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='{EXTRACTS}/{table}.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' username='tableau'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
       {style}
-      <object-graph><objects><object caption='{table}.csv' id='{object_id(table)}'><properties context=''>{relation}</properties></object></objects></object-graph>
     </datasource>"""
 
 
@@ -303,7 +295,7 @@ def worksheet_xml(s: Sheet, df: pd.DataFrame) -> str:
         filters += (f"<filter class='categorical' column='{ref(s.only[0])}'><groupfilter function='member' "
                     f"level='{instance_name(s.only[0])}' member='&quot;{esc(s.only[1])}&quot;' user:ui-domain='relevant' "
                     f"user:ui-enumeration='inclusive' user:ui-marker='enumerate' /></filter>")
-    sorts = "".join(f"<computed-sort column='{ref(d)}' direction='{u.split()[1]}' using='{ref(u.split()[0])}' />"
+    sorts = "".join(f"<sort class='computed' column='{ref(d)}' direction='{u.split()[1]}' using='{ref(u.split()[0])}' />"
                     for d, u in s.sorts)
     sliced = [*s.filters, *([s.only[0]] if s.only else [])]
     slices = f"<slices>{''.join(f'<column>{ref(f)}</column>' for f in sliced)}</slices>" if sliced else ""
@@ -536,16 +528,16 @@ def window_xml() -> str:
     cards = ("<cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' />"
              "</strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip>"
              "<strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards>")
-    out = ""
-    for i, (name, _, _, _, _, rows) in enumerate(DASHBOARDS):
+    boards = ""
+    for name, _, _, _, _, rows in DASHBOARDS:
         views = "".join(f"<viewpoint name='{esc(s)}'><zoom type='entire-view' /></viewpoint>" for s in sheets_in(rows))
-        first = " maximized='true'" if i == 0 else ""
-        out += (f"<window class='dashboard'{first} name='{esc(name)}'><viewpoints>{views}</viewpoints>"
-                f"<active id='-1' /><simple-id uuid='{new_id('window/' + name)}' /></window>")
-    for s in SHEETS:
-        out += (f"<window class='worksheet' hidden='true' name='{esc(s.name)}'>{cards}"
-                f"<viewpoint><zoom type='entire-view' /></viewpoint><simple-id uuid='{new_id('window/' + s.name)}' /></window>")
-    return out
+        boards += (f"<window class='dashboard' maximized='true' name='{esc(name)}'><viewpoints>{views}</viewpoints>"
+                   f"<active id='-1' /><device-preview visible='false' /><simple-id uuid='{new_id('window/' + name)}' />"
+                   "</window>")
+    # hidden sheet windows first and the dashboards last, so the workbook opens on a dashboard
+    sheets = "".join(f"<window class='worksheet' hidden='true' maximized='true' name='{esc(s.name)}'>{cards}"
+                     f"<simple-id uuid='{new_id('window/' + s.name)}' /></window>" for s in SHEETS)
+    return sheets + boards
 
 
 def workbook_xml(data: dict[str, pd.DataFrame]) -> str:
@@ -555,8 +547,12 @@ def workbook_xml(data: dict[str, pd.DataFrame]) -> str:
                  "<command command='tsc:brush'><param name='field-captions' value='Shopper type' />"
                  "<param name='target' value='Explore the households' /></command></action>")
     return f"""<?xml version='1.0' encoding='utf-8' ?>
-<workbook original-version='{VERSION}' source-build='0.0.0 (0000.0.0.0)' source-platform='win' version='{VERSION}' xmlns:user='http://www.tableausoftware.com/xml/user'>
-  <document-format-change-manifest><ManifestByVersion /></document-format-change-manifest>
+<workbook original-version='{VERSION}' source-build='{SOURCE_BUILD}' source-platform='win' version='{VERSION}' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <_.fcp.MarkAnimation.true...MarkAnimation />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
   <preferences><preference name='ui.encoding.shelf.height' value='24' /><preference name='ui.shelf.height' value='26' /></preferences>
   <datasources>{"".join(datasource_xml(t, df) for t, df in data.items())}
   </datasources>
@@ -570,6 +566,49 @@ def workbook_xml(data: dict[str, pd.DataFrame]) -> str:
 """
 
 
+def write_hyper(df: pd.DataFrame, path) -> int:
+    """Copy one table into a Hyper extract (table Extract.Extract) with the workbook's column types."""
+    from tableauhyperapi import (
+        Connection,
+        CreateMode,
+        HyperProcess,
+        Inserter,
+        Nullability,
+        SqlType,
+        TableDefinition,
+        TableName,
+        Telemetry,
+    )
+
+    sql = {"integer": SqlType.big_int(), "real": SqlType.double(), "string": SqlType.text(), "date": SqlType.date()}
+    kinds = {c: datatype(c, df[c]) for c in df}
+    table = TableDefinition(TableName("Extract", "Extract"),
+                            [TableDefinition.Column(c, sql[k], Nullability.NULLABLE) for c, k in kinds.items()])
+    rows = []
+    for record in df.itertuples(index=False):
+        row = []
+        for value, kind in zip(record, kinds.values(), strict=True):
+            if pd.isna(value):
+                row.append(None)
+            elif kind == "date":
+                row.append(pd.Timestamp(value).date())
+            elif kind == "integer":
+                row.append(int(value))
+            elif kind == "real":
+                row.append(float(value))
+            else:
+                row.append(str(value))
+        rows.append(row)
+    with HyperProcess(Telemetry.DO_NOT_SEND_USAGE_DATA_TO_TABLEAU, parameters={"log_config": ""}) as hyper, \
+            Connection(hyper.endpoint, str(path), CreateMode.CREATE_AND_REPLACE) as conn:
+        conn.catalog.create_schema("Extract")
+        conn.catalog.create_table(table)
+        with Inserter(conn, table) as inserter:
+            inserter.add_rows(rows)
+            inserter.execute()
+        return conn.execute_scalar_query("SELECT COUNT(*) FROM \"Extract\".\"Extract\"")
+
+
 def run() -> None:
     data = tables()
     chosen = next(m for m in data["australia_categories"].measure.unique() if m.startswith("Dollars"))
@@ -581,6 +620,12 @@ def run() -> None:
             path = OUT / "data" / f"{name}.csv"
             df.to_csv(path, index=False)
             z.write(path, f"Data/pss/{name}.csv")
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, df in data.items():
+                hyper = f"{tmp}/{name}.hyper"
+                if write_hyper(df, hyper) != len(df):
+                    raise RuntimeError(f"the {name} extract does not hold all {len(df)} rows")
+                z.write(hyper, f"{EXTRACTS}/{name}.hyper")
     log.info("%s: %s sheets, %s dashboards", WORKBOOK, len(SHEETS), len(DASHBOARDS))
 
 

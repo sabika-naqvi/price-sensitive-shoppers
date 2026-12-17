@@ -10,3 +10,4 @@ pyreadr==0.5.9
 requests==2.34.2
 scikit-learn==1.9.1
 statsmodels==0.15.0
+tableauhyperapi==0.0.27579

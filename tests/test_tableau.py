@@ -59,3 +59,19 @@ def test_dashboard_parts_stay_inside_the_page(workbook):
         x, y, w, h = (int(zone.get(k)) for k in "xywh")
         assert min(x, y) >= 0 and w > 0 and h > 0
         assert x + w <= 100_010 and y + h <= 100_010
+
+
+def test_tableau_public_can_open_it(package, workbook):
+    """Tableau Public only opens workbooks that read extracts, and needs a window to open on."""
+    for source in workbook.findall("./datasources/datasource"):
+        extract = source.find("./extract")
+        assert extract is not None and extract.get("enabled") == "true", source.get("name")
+        assert extract.find("connection").get("dbname") in package
+        layout = source.find("./layout")
+        assert layout.get("dim-percentage") and layout.get("measure-percentage")
+    windows = workbook.findall("./windows/window")
+    assert windows[-1].get("class") == "dashboard" and windows[-1].find("active") is not None
+    assert {w.get("name") for w in windows} == {s.name for s in SHEETS} | {d[0] for d in DASHBOARDS}
+    manifest = {child.tag for child in workbook.find("document-format-change-manifest")}
+    # simple-id is only read when the manifest says the workbook tracks sheet and window identifiers
+    assert {"SheetIdentifierTracking", "WindowsPersistSimpleIdentifiers"} <= manifest
