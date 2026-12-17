@@ -1,0 +1,10 @@
+channel,group,extra_buying_pct,range_low,range_high
+Mailer only,Least sensitive,21.76,17.32,25.97
+Mailer only,Middle,39.74,35.45,43.82
+Mailer only,Most sensitive,84.72,77.66,92.41
+Display only,Least sensitive,23.48,17.48,29.8
+Display only,Middle,32.74,25.97,39.64
+Display only,Most sensitive,46.01,38.99,53.19
+Mailer and display,Least sensitive,36.56,27.99,45.11
+Mailer and display,Middle,76.65,66.0,87.39
+Mailer and display,Most sensitive,136.15,123.55,150.17

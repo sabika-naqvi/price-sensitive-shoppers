@@ -1,0 +1,10 @@
+channel,channel_order,group,group_order,extra_buying,range_low,range_high
+Mailer only,1,Least sensitive,1,0.21760000000000002,0.1732,0.2597
+Mailer only,1,Middle,2,0.39740000000000003,0.35450000000000004,0.4382
+Mailer only,1,Most sensitive,3,0.8472,0.7766,0.9240999999999999
+Display only,2,Least sensitive,1,0.2348,0.1748,0.298
+Display only,2,Middle,2,0.3274,0.2597,0.39640000000000003
+Display only,2,Most sensitive,3,0.46009999999999995,0.3899,0.5318999999999999
+Mailer and display,3,Least sensitive,1,0.36560000000000004,0.2799,0.4511
+Mailer and display,3,Middle,2,0.7665000000000001,0.66,0.8739
+Mailer and display,3,Most sensitive,3,1.3615000000000002,1.2355,1.5016999999999998

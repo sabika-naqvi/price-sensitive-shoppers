@@ -1,0 +1,14 @@
+version: 2
+sources:
+  - name: raw
+    schema: "{{ env_var('BQ_RAW_DATASET', 'pss_raw') if target.type == 'bigquery' else 'raw' }}"
+    tables:
+      - name: transactions
+      - name: promotions
+      - name: products
+      - name: demographics
+      - name: campaigns
+      - name: campaign_descriptions
+      - name: coupons
+      - name: coupon_redemptions
+      - name: abs_observations

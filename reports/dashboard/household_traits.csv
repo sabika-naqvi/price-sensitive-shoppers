@@ -1,0 +1,14 @@
+trait,group,score,range_low,range_high,households
+Income,Under $35K,56.8,54.3,59.2,212
+Income,$35K to $74K,54.5,52.6,56.5,364
+Income,$75K to $124K,50.6,47.5,53.7,130
+Income,$125K and over,45.3,41.5,49.1,95
+Age,Under 35,51.3,48.7,53.8,188
+Age,35 to 54,54.5,52.8,56.2,482
+Age,55 and over,52.3,49.0,55.6,131
+Household size,1,53.0,50.7,55.3,255
+Household size,2,51.6,49.6,53.7,318
+Household size,3,52.7,49.1,56.3,109
+Household size,4 or more,59.5,56.2,62.8,119
+Children,No kids,52.3,50.7,54.0,513
+Children,Has kids,55.3,53.1,57.5,288

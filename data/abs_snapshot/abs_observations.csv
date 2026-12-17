@@ -1,0 +1,238 @@
+dataflow,measure,category_code,category_name,time_period,obs_value
+CPI,3,10001,All groups CPI,2025-04,2.4
+CPI,3,10001,All groups CPI,2025-05,2.1
+CPI,3,10001,All groups CPI,2025-06,1.9
+CPI,3,10001,All groups CPI,2025-07,3.0
+CPI,3,10001,All groups CPI,2025-08,3.2
+CPI,3,10001,All groups CPI,2025-09,3.6
+CPI,3,10001,All groups CPI,2025-10,3.8
+CPI,3,10001,All groups CPI,2025-11,3.4
+CPI,3,10001,All groups CPI,2025-12,3.8
+CPI,3,10001,All groups CPI,2026-01,3.8
+CPI,3,10001,All groups CPI,2026-02,3.7
+CPI,3,10001,All groups CPI,2026-03,4.6
+CPI,3,10001,All groups CPI,2026-04,4.2
+CPI,3,10001,All groups CPI,2026-05,4.0
+CPI,3,10001,All groups CPI,2026-06,3.8
+CPI,3,10001,All groups CPI,2026-07,3.5
+CPI,3,10001,All groups CPI,2026-08,4.0
+CPI,3,10001,All groups CPI,2026-09,4.3
+CPI,3,10001,All groups CPI,2026-10,4.9
+CPI,3,20001,Food and non-alcoholic beverages,2025-04,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2025-05,2.9
+CPI,3,20001,Food and non-alcoholic beverages,2025-06,3.5
+CPI,3,20001,Food and non-alcoholic beverages,2025-07,3.1
+CPI,3,20001,Food and non-alcoholic beverages,2025-08,3.0
+CPI,3,20001,Food and non-alcoholic beverages,2025-09,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2025-10,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2025-11,3.3
+CPI,3,20001,Food and non-alcoholic beverages,2025-12,3.4
+CPI,3,20001,Food and non-alcoholic beverages,2026-01,3.1
+CPI,3,20001,Food and non-alcoholic beverages,2026-02,3.1
+CPI,3,20001,Food and non-alcoholic beverages,2026-03,3.1
+CPI,3,20001,Food and non-alcoholic beverages,2026-04,2.8
+CPI,3,20001,Food and non-alcoholic beverages,2026-05,3.3
+CPI,3,20001,Food and non-alcoholic beverages,2026-06,3.3
+CPI,3,20001,Food and non-alcoholic beverages,2026-07,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2026-08,3.0
+CPI,3,20001,Food and non-alcoholic beverages,2026-09,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2026-10,3.5
+HSI_M,7,10,Food,2023-10,11060.1
+HSI_M,7,10,Food,2023-11,11073.4
+HSI_M,7,10,Food,2023-12,11079.2
+HSI_M,7,10,Food,2024-01,11181.2
+HSI_M,7,10,Food,2024-02,11154.8
+HSI_M,7,10,Food,2024-03,11090.4
+HSI_M,7,10,Food,2024-04,11105.2
+HSI_M,7,10,Food,2024-05,11159.1
+HSI_M,7,10,Food,2024-06,11195.8
+HSI_M,7,10,Food,2024-07,11156.4
+HSI_M,7,10,Food,2024-08,11320.6
+HSI_M,7,10,Food,2024-09,11334.6
+HSI_M,7,10,Food,2024-10,11432.6
+HSI_M,7,10,Food,2024-11,11498.7
+HSI_M,7,10,Food,2024-12,11472.1
+HSI_M,7,10,Food,2025-01,11555.2
+HSI_M,7,10,Food,2025-02,11662.6
+HSI_M,7,10,Food,2025-03,11853.1
+HSI_M,7,10,Food,2025-04,11855.1
+HSI_M,7,10,Food,2025-05,11845.7
+HSI_M,7,10,Food,2025-06,11989.4
+HSI_M,7,10,Food,2025-07,11944.6
+HSI_M,7,10,Food,2025-08,11941.7
+HSI_M,7,10,Food,2025-09,12079.9
+HSI_M,7,10,Food,2025-10,12195.3
+HSI_M,7,10,Food,2025-11,12249.3
+HSI_M,7,10,Food,2025-12,12221.8
+HSI_M,7,10,Food,2026-01,12224.8
+HSI_M,7,10,Food,2026-02,12353.8
+HSI_M,7,10,Food,2026-03,12568.6
+HSI_M,7,10,Food,2026-04,12409.1
+HSI_M,7,10,Food,2026-05,12549.3
+HSI_M,7,10,Food,2026-06,12569.8
+HSI_M,7,10,Food,2026-07,12677.2
+HSI_M,7,10,Food,2026-08,12608.6
+HSI_M,7,10,Food,2026-09,12604.3
+HSI_M,7,10,Food,2026-10,12609.7
+HSI_M,7,60,"Hotels, cafes and restaurants",2023-10,10057.6
+HSI_M,7,60,"Hotels, cafes and restaurants",2023-11,10131.6
+HSI_M,7,60,"Hotels, cafes and restaurants",2023-12,10116.2
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-01,10311.8
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-02,10377.1
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-03,10367.5
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-04,10180.0
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-05,10258.4
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-06,10302.3
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-07,10293.7
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-08,10442.4
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-09,10510.8
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-10,10593.3
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-11,10599.8
+HSI_M,7,60,"Hotels, cafes and restaurants",2024-12,10665.3
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-01,10704.7
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-02,10745.2
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-03,10683.1
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-04,10937.8
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-05,10966.0
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-06,10867.8
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-07,11006.9
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-08,10988.0
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-09,10995.2
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-10,11248.7
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-11,11302.1
+HSI_M,7,60,"Hotels, cafes and restaurants",2025-12,11342.6
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-01,11277.2
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-02,11325.4
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-03,11247.4
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-04,11330.1
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-05,11520.9
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-06,11525.3
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-07,11634.0
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-08,11695.6
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-09,11751.0
+HSI_M,7,60,"Hotels, cafes and restaurants",2026-10,11697.9
+HSI_M,7,TOT,Total,2023-10,73556.9
+HSI_M,7,TOT,Total,2023-11,73993.5
+HSI_M,7,TOT,Total,2023-12,73497.6
+HSI_M,7,TOT,Total,2024-01,74717.2
+HSI_M,7,TOT,Total,2024-02,74501.1
+HSI_M,7,TOT,Total,2024-03,74076.8
+HSI_M,7,TOT,Total,2024-04,74507.5
+HSI_M,7,TOT,Total,2024-05,74556.7
+HSI_M,7,TOT,Total,2024-06,74643.9
+HSI_M,7,TOT,Total,2024-07,74391.3
+HSI_M,7,TOT,Total,2024-08,75042.1
+HSI_M,7,TOT,Total,2024-09,74935.3
+HSI_M,7,TOT,Total,2024-10,75798.9
+HSI_M,7,TOT,Total,2024-11,76155.7
+HSI_M,7,TOT,Total,2024-12,76514.5
+HSI_M,7,TOT,Total,2025-01,76970.8
+HSI_M,7,TOT,Total,2025-02,77177.3
+HSI_M,7,TOT,Total,2025-03,77287.4
+HSI_M,7,TOT,Total,2025-04,77350.7
+HSI_M,7,TOT,Total,2025-05,78134.8
+HSI_M,7,TOT,Total,2025-06,78293.1
+HSI_M,7,TOT,Total,2025-07,78476.4
+HSI_M,7,TOT,Total,2025-08,78584.3
+HSI_M,7,TOT,Total,2025-09,78897.1
+HSI_M,7,TOT,Total,2025-10,80002.1
+HSI_M,7,TOT,Total,2025-11,80706.0
+HSI_M,7,TOT,Total,2025-12,80336.4
+HSI_M,7,TOT,Total,2026-01,80621.2
+HSI_M,7,TOT,Total,2026-02,80817.7
+HSI_M,7,TOT,Total,2026-03,82206.6
+HSI_M,7,TOT,Total,2026-04,81420.7
+HSI_M,7,TOT,Total,2026-05,82381.6
+HSI_M,7,TOT,Total,2026-06,83056.3
+HSI_M,7,TOT,Total,2026-07,83866.2
+HSI_M,7,TOT,Total,2026-08,83805.1
+HSI_M,7,TOT,Total,2026-09,84265.3
+HSI_M,7,TOT,Total,2026-10,84324.6
+HSI_M,8,10,Food,2026-08,-0.5
+HSI_M,8,10,Food,2026-09,0.0
+HSI_M,8,10,Food,2026-10,0.0
+HSI_M,8,15,Alcoholic beverages and tobacco,2026-08,-1.3
+HSI_M,8,15,Alcoholic beverages and tobacco,2026-09,-0.6
+HSI_M,8,15,Alcoholic beverages and tobacco,2026-10,0.5
+HSI_M,8,20,Clothing and footwear,2026-08,-1.2
+HSI_M,8,20,Clothing and footwear,2026-09,-0.1
+HSI_M,8,20,Clothing and footwear,2026-10,-0.2
+HSI_M,8,30,Furnishings and household equipment,2026-08,-0.8
+HSI_M,8,30,Furnishings and household equipment,2026-09,-0.3
+HSI_M,8,30,Furnishings and household equipment,2026-10,-0.3
+HSI_M,8,35,Health,2026-08,-0.7
+HSI_M,8,35,Health,2026-09,1.4
+HSI_M,8,35,Health,2026-10,-0.1
+HSI_M,8,40,Transport,2026-08,2.4
+HSI_M,8,40,Transport,2026-09,1.0
+HSI_M,8,40,Transport,2026-10,-0.5
+HSI_M,8,50,Recreation and culture,2026-08,-1.6
+HSI_M,8,50,Recreation and culture,2026-09,0.9
+HSI_M,8,50,Recreation and culture,2026-10,1.7
+HSI_M,8,60,"Hotels, cafes and restaurants",2026-08,0.5
+HSI_M,8,60,"Hotels, cafes and restaurants",2026-09,0.5
+HSI_M,8,60,"Hotels, cafes and restaurants",2026-10,-0.5
+HSI_M,8,65,Miscellaneous goods and services,2026-08,0.2
+HSI_M,8,65,Miscellaneous goods and services,2026-09,0.5
+HSI_M,8,65,Miscellaneous goods and services,2026-10,-0.4
+HSI_M,8,TOT,Total,2026-08,-0.1
+HSI_M,8,TOT,Total,2026-09,0.5
+HSI_M,8,TOT,Total,2026-10,0.1
+HSI_M,9,1,Goods,2026-09,6.7
+HSI_M,9,1,Goods,2026-10,5.1
+HSI_M,9,10,Food,2026-09,4.3
+HSI_M,9,10,Food,2026-10,3.4
+HSI_M,9,15,Alcoholic beverages and tobacco,2026-09,1.9
+HSI_M,9,15,Alcoholic beverages and tobacco,2026-10,1.6
+HSI_M,9,2,Services,2026-09,6.9
+HSI_M,9,2,Services,2026-10,5.8
+HSI_M,9,20,Clothing and footwear,2026-09,4.5
+HSI_M,9,20,Clothing and footwear,2026-10,0.2
+HSI_M,9,3,Discretionary,2026-09,7.0
+HSI_M,9,3,Discretionary,2026-10,5.3
+HSI_M,9,30,Furnishings and household equipment,2026-09,3.5
+HSI_M,9,30,Furnishings and household equipment,2026-10,0.4
+HSI_M,9,35,Health,2026-09,5.0
+HSI_M,9,35,Health,2026-10,4.2
+HSI_M,9,4,Non Discretionary,2026-09,6.5
+HSI_M,9,4,Non Discretionary,2026-10,5.7
+HSI_M,9,40,Transport,2026-09,11.7
+HSI_M,9,40,Transport,2026-10,10.2
+HSI_M,9,50,Recreation and culture,2026-09,8.1
+HSI_M,9,50,Recreation and culture,2026-10,9.3
+HSI_M,9,60,"Hotels, cafes and restaurants",2026-09,6.9
+HSI_M,9,60,"Hotels, cafes and restaurants",2026-10,4.0
+HSI_M,9,65,Miscellaneous goods and services,2026-09,7.7
+HSI_M,9,65,Miscellaneous goods and services,2026-10,5.4
+HSI_M,9,TOT,Total,2026-09,6.8
+HSI_M,9,TOT,Total,2026-10,5.4
+HSI_Q,7,10,Food,2026-Q3,36523.6
+HSI_Q,7,15,Alcoholic beverages and tobacco,2026-Q3,8122.2
+HSI_Q,7,20,Clothing and footwear,2026-Q3,13249.7
+HSI_Q,7,30,Furnishings and household equipment,2026-Q3,16632.7
+HSI_Q,7,35,Health,2026-Q3,27455.5
+HSI_Q,7,40,Transport,2026-Q3,40851.3
+HSI_Q,7,50,Recreation and culture,2026-Q3,39333.0
+HSI_Q,7,60,"Hotels, cafes and restaurants",2026-Q3,31785.8
+HSI_Q,7,65,Miscellaneous goods and services,2026-Q3,21220.3
+HSI_Q,7,TOT,Total,2026-Q3,234559.2
+HSI_Q,8,10,Food,2026-Q3,0.5
+HSI_Q,8,15,Alcoholic beverages and tobacco,2026-Q3,-1.2
+HSI_Q,8,20,Clothing and footwear,2026-Q3,1.2
+HSI_Q,8,30,Furnishings and household equipment,2026-Q3,0.1
+HSI_Q,8,35,Health,2026-Q3,1.1
+HSI_Q,8,40,Transport,2026-Q3,1.6
+HSI_Q,8,50,Recreation and culture,2026-Q3,0.5
+HSI_Q,8,60,"Hotels, cafes and restaurants",2026-Q3,-0.1
+HSI_Q,8,65,Miscellaneous goods and services,2026-Q3,1.1
+HSI_Q,8,TOT,Total,2026-Q3,0.7
+HSI_Q,9,10,Food,2026-Q3,2.8
+HSI_Q,9,15,Alcoholic beverages and tobacco,2026-Q3,-1.4
+HSI_Q,9,20,Clothing and footwear,2026-Q3,4.7
+HSI_Q,9,30,Furnishings and household equipment,2026-Q3,4.2
+HSI_Q,9,35,Health,2026-Q3,1.8
+HSI_Q,9,40,Transport,2026-Q3,4.0
+HSI_Q,9,50,Recreation and culture,2026-Q3,4.5
+HSI_Q,9,60,"Hotels, cafes and restaurants",2026-Q3,2.4
+HSI_Q,9,65,Miscellaneous goods and services,2026-Q3,3.5
+HSI_Q,9,TOT,Total,2026-Q3,3.2

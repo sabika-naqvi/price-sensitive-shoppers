@@ -1,0 +1,5 @@
+approach,auc,auc_low,auc_high,top_10_redeemed_pct,top_10_lift,everyone_redeemed_pct
+Logistic regression (chosen),0.836,0.809,0.863,59.38,4.5,13.14
+Gradient boosted trees,0.826,0.798,0.852,54.91,4.2,13.14
+Rule: past redeemers first,0.737,0.701,0.772,42.86,3.3,13.14
+Rule: biggest spenders first,0.574,0.536,0.612,15.18,1.2,13.14

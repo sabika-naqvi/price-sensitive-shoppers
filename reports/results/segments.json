@@ -1,0 +1,147 @@
+{
+  "search": [
+    {
+      "k": 2,
+      "silhouette": 0.215,
+      "stability": 0.9641
+    },
+    {
+      "k": 3,
+      "silhouette": 0.2041,
+      "stability": 0.9259
+    },
+    {
+      "k": 4,
+      "silhouette": 0.201,
+      "stability": 0.937
+    },
+    {
+      "k": 5,
+      "silhouette": 0.1803,
+      "stability": 0.9143
+    },
+    {
+      "k": 6,
+      "silhouette": 0.1711,
+      "stability": 0.687
+    },
+    {
+      "k": 7,
+      "silhouette": 0.1744,
+      "stability": 0.7805
+    }
+  ],
+  "chosen_k": 5,
+  "segments": [
+    {
+      "segment": "Deal hunters",
+      "discount_spend_share": 0.591,
+      "promo_response_index": 1.4882,
+      "private_label_share": 0.2608,
+      "trips_per_active_week": 1.6216,
+      "avg_basket_value": 30.8107,
+      "spend": 1572.48,
+      "baskets": 55.0,
+      "discount_depth": 0.2122,
+      "price_sensitivity_score": 72.362,
+      "households": 437,
+      "share_of_households": 0.2034,
+      "share_of_spend": 0.2086,
+      "share_of_discount": 0.2988,
+      "promotion_buying_ratio": 2.012,
+      "price_elasticity": -3.2108,
+      "extra_units_pct": 40.2542,
+      "redeemed_any_campaign": 0.3954,
+      "under_35k_income": 0.2879,
+      "households_with_demographics": 198
+    },
+    {
+      "segment": "Frequent top-up shoppers",
+      "discount_spend_share": 0.4786,
+      "promo_response_index": 1.3274,
+      "private_label_share": 0.2362,
+      "trips_per_active_week": 3.0417,
+      "avg_basket_value": 19.3281,
+      "spend": 2918.53,
+      "baskets": 147.0,
+      "discount_depth": 0.1537,
+      "price_sensitivity_score": 54.8888,
+      "households": 309,
+      "share_of_households": 0.1438,
+      "share_of_spend": 0.2509,
+      "share_of_discount": 0.2524,
+      "promotion_buying_ratio": 1.6106,
+      "price_elasticity": -2.1115,
+      "extra_units_pct": 24.9157,
+      "redeemed_any_campaign": 0.2959,
+      "under_35k_income": 0.3771,
+      "households_with_demographics": 175
+    },
+    {
+      "segment": "Home brand savers",
+      "discount_spend_share": 0.5102,
+      "promo_response_index": 1.0834,
+      "private_label_share": 0.3167,
+      "trips_per_active_week": 1.4286,
+      "avg_basket_value": 19.1252,
+      "spend": 586.825,
+      "baskets": 30.0,
+      "discount_depth": 0.1728,
+      "price_sensitivity_score": 53.7977,
+      "households": 372,
+      "share_of_households": 0.1731,
+      "share_of_spend": 0.0691,
+      "share_of_discount": 0.0777,
+      "promotion_buying_ratio": 1.2749,
+      "price_elasticity": -2.2025,
+      "extra_units_pct": 26.1194,
+      "redeemed_any_campaign": 0.0933,
+      "under_35k_income": 0.3559,
+      "households_with_demographics": 59
+    },
+    {
+      "segment": "Big-basket regulars",
+      "discount_spend_share": 0.4555,
+      "promo_response_index": 1.1836,
+      "private_label_share": 0.1684,
+      "trips_per_active_week": 1.4324,
+      "avg_basket_value": 48.9375,
+      "spend": 2105.14,
+      "baskets": 43.0,
+      "discount_depth": 0.1366,
+      "price_sensitivity_score": 42.1847,
+      "households": 606,
+      "share_of_households": 0.282,
+      "share_of_spend": 0.38,
+      "share_of_discount": 0.3077,
+      "promotion_buying_ratio": 1.3177,
+      "price_elasticity": -1.3171,
+      "extra_units_pct": 14.8856,
+      "redeemed_any_campaign": 0.3077,
+      "under_35k_income": 0.1697,
+      "households_with_demographics": 277
+    },
+    {
+      "segment": "Full-price shoppers",
+      "discount_spend_share": 0.3709,
+      "promo_response_index": 1.0,
+      "private_label_share": 0.1545,
+      "trips_per_active_week": 1.4286,
+      "avg_basket_value": 20.1338,
+      "spend": 694.49,
+      "baskets": 32.0,
+      "discount_depth": 0.1144,
+      "price_sensitivity_score": 28.074,
+      "households": 425,
+      "share_of_households": 0.1978,
+      "share_of_spend": 0.0915,
+      "share_of_discount": 0.0635,
+      "promotion_buying_ratio": 1.1051,
+      "price_elasticity": -1.3362,
+      "extra_units_pct": 15.118,
+      "redeemed_any_campaign": 0.083,
+      "under_35k_income": 0.2283,
+      "households_with_demographics": 92
+    }
+  ]
+}

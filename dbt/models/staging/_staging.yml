@@ -1,0 +1,21 @@
+version: 2
+models:
+  - name: stg_transactions
+    columns:
+      - name: household_id
+        data_tests: [not_null]
+      - name: product_id
+        data_tests:
+          # 4,836 lines (about $173 of $4.6m) have no product record. They carry almost no sales and
+          # are left out by the join in int_grocery_lines. Warn at the known count, fail above it.
+          - relationships:
+              arguments: {to: ref('stg_products'), field: product_id}
+              config: {severity: error, warn_if: ">0", error_if: ">4836"}
+  - name: stg_products
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+  - name: stg_abs_observations
+    columns:
+      - name: obs_value
+        data_tests: [not_null]

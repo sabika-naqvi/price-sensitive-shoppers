@@ -1,0 +1,15 @@
+pss:
+  target: "{{ env_var('PSS_TARGET', 'duckdb') }}"
+  outputs:
+    duckdb:
+      type: duckdb
+      path: "{{ env_var('PSS_DUCKDB_PATH', '../data/warehouse.duckdb') }}"
+      threads: 2
+    bigquery:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT', 'set-me') }}"
+      dataset: "{{ env_var('BQ_DATASET', 'pss') }}"
+      location: "{{ env_var('GCP_LOCATION', 'australia-southeast1') }}"
+      threads: 4
+      maximum_bytes_billed: 20000000000

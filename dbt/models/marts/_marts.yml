@@ -1,0 +1,46 @@
+version: 2
+models:
+  - name: mart_household_features
+    description: One row per household, full-year behaviour used for the price sensitivity score.
+    columns:
+      - name: household_id
+        data_tests: [unique, not_null]
+      - name: discount_spend_share
+        data_tests:
+          - between: {arguments: {low: 0, high: 1}}
+      - name: private_label_share
+        data_tests:
+          - between: {arguments: {low: 0, high: 1}}
+      - name: coupon_redemption_rate
+        data_tests:
+          - between: {arguments: {low: 0, high: 1}}
+      - name: promo_response_index
+        data_tests: [not_null]
+  - name: mart_campaign_response
+    description: One row per household and campaign received. Features stop the day before the campaign starts.
+    columns:
+      - name: household_id
+        data_tests: [not_null]
+      - name: campaign_id
+        data_tests: [not_null]
+      - name: redeemed
+        data_tests:
+          - accepted_values: {arguments: {values: [0, 1], quote: false}}
+  - name: mart_household_demographics
+    description: Profile of the 801 households that shared demographic details.
+    columns:
+      - name: household_id
+        data_tests: [unique, not_null]
+  - name: mart_household_halves
+    description: The same behaviour features for weeks 1 to 26 (half 1) and 27 to 53 (half 2).
+  - name: mart_product_week_demand
+    description: Second-half units and prices for the 500 best-selling products, for the price response check.
+  - name: mart_channel_chances
+    description: Second-half buying chances by household and promotion channel.
+  - name: mart_australia_spending
+    description: Latest ABS household spending by category.
+  - name: mart_australia_food
+    description: ABS food spending growth beside food price growth.
+    columns:
+      - name: time_period
+        data_tests: [unique, not_null]

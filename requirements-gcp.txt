@@ -1,0 +1,4 @@
+-r requirements.txt
+dbt-bigquery>=1.9
+google-cloud-bigquery[pandas]>=3.25
+google-cloud-storage>=2.18

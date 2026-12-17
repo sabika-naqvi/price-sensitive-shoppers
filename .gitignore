@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data and warehouse files are rebuilt by the pipeline
+data/raw/
+*.duckdb
+*.duckdb.wal
+
+# dbt
+dbt/target/
+dbt/logs/
+logs/
+dbt/.user.yml
+
+# Secrets
+.env
+*service-account*.json
+*credentials*.json
+.DS_Store

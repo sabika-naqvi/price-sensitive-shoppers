@@ -1,0 +1,27 @@
+[project]
+name = "price-sensitive-shoppers"
+version = "1.0.0"
+description = "Which grocery shoppers are most price sensitive, and how supermarkets should target specials to them"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/pss/tableau.py" = ["E501"]  # long lines of workbook XML read better unbroken

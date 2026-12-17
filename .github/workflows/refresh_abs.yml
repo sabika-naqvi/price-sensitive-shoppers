@@ -1,0 +1,38 @@
+name: Refresh Australian data
+on:
+  schedule:
+    - cron: "17 3 8 * *"   # 8th of each month, after the ABS spending and price releases
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+      PSS_ABS_SOURCE: api      # fail loudly instead of falling back to the snapshot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements*.txt}
+      - run: pip install -r requirements-dev.txt
+      - name: Pull the latest release from the ABS
+        run: python -m pss.extract_abs --save-snapshot
+      - name: Rebuild and test the Australian tables
+        run: |
+          python -m pss.load --tables abs_observations
+          cd dbt && dbt build --profiles-dir . --select +mart_australia_spending +mart_australia_food
+      - run: python -m pss.export --only-australia
+      - run: pytest -q tests/test_extract_abs.py
+      - name: Save the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/abs_snapshot reports/dashboard
+          git diff --cached --quiet || (git commit -m "Refresh ABS data" && git push)
+      - name: Raise an issue if anything failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "ABS refresh failed" --body "See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

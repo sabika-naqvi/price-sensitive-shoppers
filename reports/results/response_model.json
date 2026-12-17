@@ -1,0 +1,653 @@
+{
+  "train": {
+    "rows": 3780,
+    "campaigns": 14,
+    "households": 1386,
+    "redemption_rate": 0.1222
+  },
+  "test": {
+    "rows": 2238,
+    "campaigns": 7,
+    "households": 1230,
+    "redemption_rate": 0.1314,
+    "redeemers": 294,
+    "households_not_in_training": 155
+  },
+  "left_out_rows": 571,
+  "tuning": {
+    "logistic_c": 0.3,
+    "boosting_trees": 100,
+    "boosting_leaves": 4,
+    "cv_average_precision": {
+      "logistic_regression": 0.4319,
+      "gradient_boosting": 0.3916
+    }
+  },
+  "chosen_on_training_folds": "logistic_regression",
+  "metrics": {
+    "logistic_regression": {
+      "roc_auc": 0.8362,
+      "average_precision": 0.5095,
+      "within_campaign_auc": 0.8403,
+      "brier": 0.0949,
+      "top_k": [
+        {
+          "share_targeted": 0.05,
+          "households_targeted": 112,
+          "precision": 0.6696,
+          "lift": 5.0975,
+          "share_of_redeemers_reached": 0.2551
+        },
+        {
+          "share_targeted": 0.1,
+          "households_targeted": 224,
+          "precision": 0.5938,
+          "lift": 4.5198,
+          "share_of_redeemers_reached": 0.4524
+        },
+        {
+          "share_targeted": 0.2,
+          "households_targeted": 448,
+          "precision": 0.4018,
+          "lift": 3.0585,
+          "share_of_redeemers_reached": 0.6122
+        },
+        {
+          "share_targeted": 0.3,
+          "households_targeted": 671,
+          "precision": 0.3234,
+          "lift": 2.4618,
+          "share_of_redeemers_reached": 0.7381
+        }
+      ]
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8257,
+      "average_precision": 0.5048,
+      "within_campaign_auc": 0.8213,
+      "brier": 0.0905,
+      "top_k": [
+        {
+          "share_targeted": 0.05,
+          "households_targeted": 112,
+          "precision": 0.6696,
+          "lift": 5.0975,
+          "share_of_redeemers_reached": 0.2551
+        },
+        {
+          "share_targeted": 0.1,
+          "households_targeted": 224,
+          "precision": 0.5491,
+          "lift": 4.1799,
+          "share_of_redeemers_reached": 0.4184
+        },
+        {
+          "share_targeted": 0.2,
+          "households_targeted": 448,
+          "precision": 0.404,
+          "lift": 3.0755,
+          "share_of_redeemers_reached": 0.6156
+        },
+        {
+          "share_targeted": 0.3,
+          "households_targeted": 671,
+          "precision": 0.3234,
+          "lift": 2.4618,
+          "share_of_redeemers_reached": 0.7381
+        }
+      ]
+    },
+    "rule_past_redeemers_then_spend": {
+      "roc_auc": 0.7374,
+      "average_precision": 0.3286,
+      "within_campaign_auc": 0.7879,
+      "top_k": [
+        {
+          "share_targeted": 0.05,
+          "households_targeted": 112,
+          "precision": 0.4732,
+          "lift": 3.6022,
+          "share_of_redeemers_reached": 0.1803
+        },
+        {
+          "share_targeted": 0.1,
+          "households_targeted": 224,
+          "precision": 0.4286,
+          "lift": 3.2624,
+          "share_of_redeemers_reached": 0.3265
+        },
+        {
+          "share_targeted": 0.2,
+          "households_targeted": 448,
+          "precision": 0.3259,
+          "lift": 2.4808,
+          "share_of_redeemers_reached": 0.4966
+        },
+        {
+          "share_targeted": 0.3,
+          "households_targeted": 671,
+          "precision": 0.2772,
+          "lift": 2.1101,
+          "share_of_redeemers_reached": 0.6327
+        }
+      ]
+    },
+    "rule_biggest_spenders": {
+      "roc_auc": 0.5742,
+      "average_precision": 0.1548,
+      "within_campaign_auc": 0.6376,
+      "top_k": [
+        {
+          "share_targeted": 0.05,
+          "households_targeted": 112,
+          "precision": 0.1339,
+          "lift": 1.0195,
+          "share_of_redeemers_reached": 0.051
+        },
+        {
+          "share_targeted": 0.1,
+          "households_targeted": 224,
+          "precision": 0.1518,
+          "lift": 1.1554,
+          "share_of_redeemers_reached": 0.1156
+        },
+        {
+          "share_targeted": 0.2,
+          "households_targeted": 448,
+          "precision": 0.1652,
+          "lift": 1.2574,
+          "share_of_redeemers_reached": 0.2517
+        },
+        {
+          "share_targeted": 0.3,
+          "households_targeted": 671,
+          "precision": 0.1565,
+          "lift": 1.1912,
+          "share_of_redeemers_reached": 0.3571
+        }
+      ]
+    }
+  },
+  "bootstrap": {
+    "intervals": {
+      "logistic_regression": {
+        "roc_auc": [
+          0.809,
+          0.8625
+        ],
+        "precision_top_10": [
+          0.5111,
+          0.6651
+        ]
+      },
+      "gradient_boosting": {
+        "roc_auc": [
+          0.798,
+          0.8524
+        ],
+        "precision_top_10": [
+          0.4864,
+          0.6099
+        ]
+      },
+      "rule_past_redeemers_then_spend": {
+        "roc_auc": [
+          0.701,
+          0.7723
+        ],
+        "precision_top_10": [
+          0.3506,
+          0.5089
+        ]
+      },
+      "rule_biggest_spenders": {
+        "roc_auc": [
+          0.5358,
+          0.6122
+        ],
+        "precision_top_10": [
+          0.0929,
+          0.2072
+        ]
+      }
+    },
+    "boosting_minus_logistic_auc": [
+      -0.0198,
+      -0.0102,
+      0.0001
+    ]
+  },
+  "lift_curve": {
+    "logistic_regression": [
+      {
+        "share_targeted": 0.05,
+        "share_reached": 0.2551
+      },
+      {
+        "share_targeted": 0.1,
+        "share_reached": 0.4524
+      },
+      {
+        "share_targeted": 0.15,
+        "share_reached": 0.5612
+      },
+      {
+        "share_targeted": 0.2,
+        "share_reached": 0.6122
+      },
+      {
+        "share_targeted": 0.25,
+        "share_reached": 0.6905
+      },
+      {
+        "share_targeted": 0.3,
+        "share_reached": 0.7381
+      },
+      {
+        "share_targeted": 0.35,
+        "share_reached": 0.7789
+      },
+      {
+        "share_targeted": 0.4,
+        "share_reached": 0.8197
+      },
+      {
+        "share_targeted": 0.45,
+        "share_reached": 0.8537
+      },
+      {
+        "share_targeted": 0.5,
+        "share_reached": 0.8741
+      },
+      {
+        "share_targeted": 0.55,
+        "share_reached": 0.915
+      },
+      {
+        "share_targeted": 0.6,
+        "share_reached": 0.932
+      },
+      {
+        "share_targeted": 0.65,
+        "share_reached": 0.9524
+      },
+      {
+        "share_targeted": 0.7,
+        "share_reached": 0.9592
+      },
+      {
+        "share_targeted": 0.75,
+        "share_reached": 0.9694
+      },
+      {
+        "share_targeted": 0.8,
+        "share_reached": 0.9762
+      },
+      {
+        "share_targeted": 0.85,
+        "share_reached": 0.9796
+      },
+      {
+        "share_targeted": 0.9,
+        "share_reached": 0.9932
+      },
+      {
+        "share_targeted": 0.95,
+        "share_reached": 0.9966
+      },
+      {
+        "share_targeted": 1.0,
+        "share_reached": 1.0
+      }
+    ],
+    "gradient_boosting": [
+      {
+        "share_targeted": 0.05,
+        "share_reached": 0.2551
+      },
+      {
+        "share_targeted": 0.1,
+        "share_reached": 0.4184
+      },
+      {
+        "share_targeted": 0.15,
+        "share_reached": 0.5374
+      },
+      {
+        "share_targeted": 0.2,
+        "share_reached": 0.6156
+      },
+      {
+        "share_targeted": 0.25,
+        "share_reached": 0.6905
+      },
+      {
+        "share_targeted": 0.3,
+        "share_reached": 0.7381
+      },
+      {
+        "share_targeted": 0.35,
+        "share_reached": 0.7755
+      },
+      {
+        "share_targeted": 0.4,
+        "share_reached": 0.8027
+      },
+      {
+        "share_targeted": 0.45,
+        "share_reached": 0.8435
+      },
+      {
+        "share_targeted": 0.5,
+        "share_reached": 0.8673
+      },
+      {
+        "share_targeted": 0.55,
+        "share_reached": 0.8912
+      },
+      {
+        "share_targeted": 0.6,
+        "share_reached": 0.9184
+      },
+      {
+        "share_targeted": 0.65,
+        "share_reached": 0.9354
+      },
+      {
+        "share_targeted": 0.7,
+        "share_reached": 0.9524
+      },
+      {
+        "share_targeted": 0.75,
+        "share_reached": 0.9592
+      },
+      {
+        "share_targeted": 0.8,
+        "share_reached": 0.966
+      },
+      {
+        "share_targeted": 0.85,
+        "share_reached": 0.9728
+      },
+      {
+        "share_targeted": 0.9,
+        "share_reached": 0.983
+      },
+      {
+        "share_targeted": 0.95,
+        "share_reached": 0.9932
+      },
+      {
+        "share_targeted": 1.0,
+        "share_reached": 1.0
+      }
+    ],
+    "rule_past_redeemers_then_spend": [
+      {
+        "share_targeted": 0.05,
+        "share_reached": 0.1803
+      },
+      {
+        "share_targeted": 0.1,
+        "share_reached": 0.3265
+      },
+      {
+        "share_targeted": 0.15,
+        "share_reached": 0.4184
+      },
+      {
+        "share_targeted": 0.2,
+        "share_reached": 0.4966
+      },
+      {
+        "share_targeted": 0.25,
+        "share_reached": 0.5952
+      },
+      {
+        "share_targeted": 0.3,
+        "share_reached": 0.6327
+      },
+      {
+        "share_targeted": 0.35,
+        "share_reached": 0.6871
+      },
+      {
+        "share_targeted": 0.4,
+        "share_reached": 0.7177
+      },
+      {
+        "share_targeted": 0.45,
+        "share_reached": 0.7347
+      },
+      {
+        "share_targeted": 0.5,
+        "share_reached": 0.7551
+      },
+      {
+        "share_targeted": 0.55,
+        "share_reached": 0.7789
+      },
+      {
+        "share_targeted": 0.6,
+        "share_reached": 0.8197
+      },
+      {
+        "share_targeted": 0.65,
+        "share_reached": 0.8503
+      },
+      {
+        "share_targeted": 0.7,
+        "share_reached": 0.8844
+      },
+      {
+        "share_targeted": 0.75,
+        "share_reached": 0.898
+      },
+      {
+        "share_targeted": 0.8,
+        "share_reached": 0.9116
+      },
+      {
+        "share_targeted": 0.85,
+        "share_reached": 0.9524
+      },
+      {
+        "share_targeted": 0.9,
+        "share_reached": 0.9694
+      },
+      {
+        "share_targeted": 0.95,
+        "share_reached": 0.9864
+      },
+      {
+        "share_targeted": 1.0,
+        "share_reached": 1.0
+      }
+    ],
+    "rule_biggest_spenders": [
+      {
+        "share_targeted": 0.05,
+        "share_reached": 0.051
+      },
+      {
+        "share_targeted": 0.1,
+        "share_reached": 0.1156
+      },
+      {
+        "share_targeted": 0.15,
+        "share_reached": 0.1803
+      },
+      {
+        "share_targeted": 0.2,
+        "share_reached": 0.2517
+      },
+      {
+        "share_targeted": 0.25,
+        "share_reached": 0.3095
+      },
+      {
+        "share_targeted": 0.3,
+        "share_reached": 0.3571
+      },
+      {
+        "share_targeted": 0.35,
+        "share_reached": 0.398
+      },
+      {
+        "share_targeted": 0.4,
+        "share_reached": 0.4694
+      },
+      {
+        "share_targeted": 0.45,
+        "share_reached": 0.517
+      },
+      {
+        "share_targeted": 0.5,
+        "share_reached": 0.5816
+      },
+      {
+        "share_targeted": 0.55,
+        "share_reached": 0.6531
+      },
+      {
+        "share_targeted": 0.6,
+        "share_reached": 0.7007
+      },
+      {
+        "share_targeted": 0.65,
+        "share_reached": 0.7517
+      },
+      {
+        "share_targeted": 0.7,
+        "share_reached": 0.8129
+      },
+      {
+        "share_targeted": 0.75,
+        "share_reached": 0.8537
+      },
+      {
+        "share_targeted": 0.8,
+        "share_reached": 0.9014
+      },
+      {
+        "share_targeted": 0.85,
+        "share_reached": 0.9422
+      },
+      {
+        "share_targeted": 0.9,
+        "share_reached": 0.9592
+      },
+      {
+        "share_targeted": 0.95,
+        "share_reached": 0.983
+      },
+      {
+        "share_targeted": 1.0,
+        "share_reached": 1.0
+      }
+    ]
+  },
+  "permutation_importance": [
+    {
+      "feature": "Past items bought with a coupon",
+      "auc_drop": 0.065
+    },
+    {
+      "feature": "Past campaign coupons redeemed",
+      "auc_drop": 0.0546
+    },
+    {
+      "feature": "Campaign type",
+      "auc_drop": 0.0434
+    },
+    {
+      "feature": "Past spend on the campaign's products",
+      "auc_drop": 0.0297
+    },
+    {
+      "feature": "Campaigns received before",
+      "auc_drop": 0.0093
+    },
+    {
+      "feature": "Spend in the last 28 days",
+      "auc_drop": 0.0061
+    },
+    {
+      "feature": "Shopping trips per week",
+      "auc_drop": 0.0059
+    },
+    {
+      "feature": "Share of spend on the campaign's products",
+      "auc_drop": 0.0013
+    },
+    {
+      "feature": "Average discount depth",
+      "auc_drop": 0.0013
+    },
+    {
+      "feature": "Days since last trip",
+      "auc_drop": 0.001
+    },
+    {
+      "feature": "Share of spend on discount",
+      "auc_drop": 0.0007
+    },
+    {
+      "feature": "Spend per week",
+      "auc_drop": 0.0001
+    },
+    {
+      "feature": "Share of spend on private label",
+      "auc_drop": 0.0
+    }
+  ],
+  "logistic_coefficients": {
+    "prior_baskets_per_week": -0.209,
+    "prior_spend_per_week": -0.0044,
+    "spend_last_28_days": 0.2807,
+    "days_since_last_trip": -0.1196,
+    "prior_campaign_product_spend": 0.5895,
+    "prior_coupon_lines": 0.666,
+    "prior_redemptions": 0.3501,
+    "prior_discount_spend_share": 0.0851,
+    "prior_discount_depth": 0.0934,
+    "prior_private_label_share": -0.0216,
+    "prior_campaign_product_share": -0.2832,
+    "prior_campaigns_received": -0.0987,
+    "campaign_type_Type A": 0.7423,
+    "campaign_type_Type B": -0.4897,
+    "campaign_type_Type C": -0.2286
+  },
+  "top_20pct_by_segment": [
+    {
+      "segment": "Big-basket regulars",
+      "offers": 775,
+      "targeted_rate": 0.2323,
+      "redeemed_rate": 0.1342
+    },
+    {
+      "segment": "Deal hunters",
+      "offers": 499,
+      "targeted_rate": 0.3447,
+      "redeemed_rate": 0.2345
+    },
+    {
+      "segment": "Frequent top-up shoppers",
+      "offers": 610,
+      "targeted_rate": 0.1311,
+      "redeemed_rate": 0.0885
+    },
+    {
+      "segment": "Full-price shoppers",
+      "offers": 201,
+      "targeted_rate": 0.0299,
+      "redeemed_rate": 0.0398
+    },
+    {
+      "segment": "Home brand savers",
+      "offers": 151,
+      "targeted_rate": 0.0662,
+      "redeemed_rate": 0.0728
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "households_total": 2467,
+  "households_scored": 2149,
+  "households_in_both_halves": 1716,
+  "households_first_half": 1861,
+  "signal_correlations": {
+    "discount_spend_share": {
+      "discount_spend_share": 1.0,
+      "promo_response_index": 0.4,
+      "coupon_redemption_rate": 0.194,
+      "private_label_share": 0.357
+    },
+    "promo_response_index": {
+      "discount_spend_share": 0.4,
+      "promo_response_index": 1.0,
+      "coupon_redemption_rate": 0.242,
+      "private_label_share": 0.203
+    },
+    "coupon_redemption_rate": {
+      "discount_spend_share": 0.194,
+      "promo_response_index": 0.242,
+      "coupon_redemption_rate": 1.0,
+      "private_label_share": -0.032
+    },
+    "private_label_share": {
+      "discount_spend_share": 0.357,
+      "promo_response_index": 0.203,
+      "coupon_redemption_rate": -0.032,
+      "private_label_share": 1.0
+    }
+  },
+  "score_correlation_with_spend": 0.189,
+  "score_correlation_with_trips": 0.2037,
+  "split_half_reliability": 0.7273,
+  "split_half_by_signal": {
+    "discount_spend_share": 0.7002,
+    "promo_response_index": 0.421,
+    "private_label_share": 0.7651
+  },
+  "rank_correlation_without_coupons": 0.9669,
+  "tier_medians": [
+    {
+      "tier": "Least sensitive",
+      "discount_spend_share": 0.3874,
+      "promo_response_index": 1.0433,
+      "coupon_redemption_rate": 0.0,
+      "private_label_share": 0.1483,
+      "spend": 1138.77,
+      "baskets": 38.0,
+      "avg_basket_value": 28.7667,
+      "discount_depth": 0.1158
+    },
+    {
+      "tier": "Middle",
+      "discount_spend_share": 0.4785,
+      "promo_response_index": 1.205,
+      "coupon_redemption_rate": 0.0,
+      "private_label_share": 0.2169,
+      "spend": 1335.575,
+      "baskets": 48.0,
+      "avg_basket_value": 26.3767,
+      "discount_depth": 0.1523
+    },
+    {
+      "tier": "Most sensitive",
+      "discount_spend_share": 0.5696,
+      "promo_response_index": 1.4254,
+      "coupon_redemption_rate": 0.0,
+      "private_label_share": 0.2803,
+      "spend": 1704.5,
+      "baskets": 59.0,
+      "avg_basket_value": 28.2279,
+      "discount_depth": 0.1993
+    }
+  ],
+  "second_half_discounts_by_first_half_tier": [
+    {
+      "tier": "Least sensitive",
+      "households": 554,
+      "spend": 634158.96,
+      "shelf": 717397.53,
+      "discount": 82884.45,
+      "discount_depth": 0.1155,
+      "share_of_discount": 0.2259,
+      "share_of_spend": 0.3167,
+      "discount_per_household": 149.6109
+    },
+    {
+      "tier": "Middle",
+      "households": 566,
+      "spend": 664951.83,
+      "shelf": 780126.54,
+      "discount": 114546.14,
+      "discount_depth": 0.1468,
+      "share_of_discount": 0.3122,
+      "share_of_spend": 0.3321,
+      "discount_per_household": 202.3783
+    },
+    {
+      "tier": "Most sensitive",
+      "households": 596,
+      "spend": 703198.78,
+      "shelf": 873974.16,
+      "discount": 169497.69,
+      "discount_depth": 0.1939,
+      "share_of_discount": 0.4619,
+      "share_of_spend": 0.3512,
+      "discount_per_household": 284.3921
+    }
+  ],
+  "second_half_elasticity_by_first_half_tier": [
+    {
+      "tier": "Least sensitive",
+      "elasticity": -1.0461,
+      "ci_low": -1.2221,
+      "ci_high": -0.8417,
+      "products": 443,
+      "extra_units_pct": 11.6524,
+      "extra_units_ci_low": 9.2732,
+      "extra_units_ci_high": 13.7417
+    },
+    {
+      "tier": "Middle",
+      "elasticity": -1.6564,
+      "ci_low": -1.8352,
+      "ci_high": -1.434,
+      "products": 439,
+      "extra_units_pct": 19.0674,
+      "extra_units_ci_low": 16.3095,
+      "extra_units_ci_high": 21.3315
+    },
+    {
+      "tier": "Most sensitive",
+      "elasticity": -2.7178,
+      "ci_low": -3.0791,
+      "ci_high": -2.3195,
+      "products": 438,
+      "extra_units_pct": 33.1556,
+      "extra_units_ci_low": 27.6836,
+      "extra_units_ci_high": 38.3229
+    }
+  ],
+  "second_half_channel_response_by_first_half_tier": [
+    {
+      "channel": "Mailer only",
+      "tier": "Least sensitive",
+      "ratio": 1.2176,
+      "ci_low": 1.1732,
+      "ci_high": 1.2597,
+      "households": 478
+    },
+    {
+      "channel": "Mailer only",
+      "tier": "Middle",
+      "ratio": 1.3974,
+      "ci_low": 1.3545,
+      "ci_high": 1.4382,
+      "households": 512
+    },
+    {
+      "channel": "Mailer only",
+      "tier": "Most sensitive",
+      "ratio": 1.8472,
+      "ci_low": 1.7766,
+      "ci_high": 1.9241,
+      "households": 555
+    },
+    {
+      "channel": "Display only",
+      "tier": "Least sensitive",
+      "ratio": 1.2348,
+      "ci_low": 1.1748,
+      "ci_high": 1.298,
+      "households": 423
+    },
+    {
+      "channel": "Display only",
+      "tier": "Middle",
+      "ratio": 1.3274,
+      "ci_low": 1.2597,
+      "ci_high": 1.3964,
+      "households": 441
+    },
+    {
+      "channel": "Display only",
+      "tier": "Most sensitive",
+      "ratio": 1.4601,
+      "ci_low": 1.3899,
+      "ci_high": 1.5319,
+      "households": 518
+    },
+    {
+      "channel": "Mailer and display",
+      "tier": "Least sensitive",
+      "ratio": 1.3656,
+      "ci_low": 1.2799,
+      "ci_high": 1.4511,
+      "households": 401
+    },
+    {
+      "channel": "Mailer and display",
+      "tier": "Middle",
+      "ratio": 1.7665,
+      "ci_low": 1.66,
+      "ci_high": 1.8739,
+      "households": 430
+    },
+    {
+      "channel": "Mailer and display",
+      "tier": "Most sensitive",
+      "ratio": 2.3615,
+      "ci_low": 2.2355,
+      "ci_high": 2.5017,
+      "households": 509
+    }
+  ],
+  "overall": {
+    "grocery_spend": 4186645.64,
+    "loyalty_discount": 779143.83,
+    "discount_depth": 0.1568,
+    "discount_spend_share": 0.4773
+  }
+}

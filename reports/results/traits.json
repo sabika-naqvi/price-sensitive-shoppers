@@ -1,0 +1,174 @@
+{
+  "households": 801,
+  "r_squared": 0.0598,
+  "demographics_only_r_squared": 0.0865,
+  "demographics_only_adjusted_r_squared": 0.0594,
+  "by_income": [
+    {
+      "group": "Under $35K",
+      "households": 212,
+      "mean_score": 56.7503,
+      "ci_low": 54.3246,
+      "ci_high": 59.176
+    },
+    {
+      "group": "$35K to $74K",
+      "households": 364,
+      "mean_score": 54.5496,
+      "ci_low": 52.5782,
+      "ci_high": 56.5211
+    },
+    {
+      "group": "$75K to $124K",
+      "households": 130,
+      "mean_score": 50.5877,
+      "ci_low": 47.5105,
+      "ci_high": 53.665
+    },
+    {
+      "group": "$125K and over",
+      "households": 95,
+      "mean_score": 45.2759,
+      "ci_low": 41.4615,
+      "ci_high": 49.0903
+    }
+  ],
+  "by_age": [
+    {
+      "group": "Under 35",
+      "households": 188,
+      "mean_score": 51.2605,
+      "ci_low": 48.7063,
+      "ci_high": 53.8146
+    },
+    {
+      "group": "35 to 54",
+      "households": 482,
+      "mean_score": 54.5099,
+      "ci_low": 52.7908,
+      "ci_high": 56.229
+    },
+    {
+      "group": "55 and over",
+      "households": 131,
+      "mean_score": 52.3207,
+      "ci_low": 49.0351,
+      "ci_high": 55.6062
+    }
+  ],
+  "by_size": [
+    {
+      "group": "1",
+      "households": 255,
+      "mean_score": 53.0266,
+      "ci_low": 50.7106,
+      "ci_high": 55.3426
+    },
+    {
+      "group": "2",
+      "households": 318,
+      "mean_score": 51.6201,
+      "ci_low": 49.5522,
+      "ci_high": 53.6879
+    },
+    {
+      "group": "3",
+      "households": 109,
+      "mean_score": 52.7318,
+      "ci_low": 49.1343,
+      "ci_high": 56.3292
+    },
+    {
+      "group": "4 or more",
+      "households": 119,
+      "mean_score": 59.4959,
+      "ci_low": 56.2002,
+      "ci_high": 62.7917
+    }
+  ],
+  "by_kids": [
+    {
+      "group": "No kids",
+      "households": 513,
+      "mean_score": 52.3169,
+      "ci_low": 50.6738,
+      "ci_high": 53.9599
+    },
+    {
+      "group": "Has kids",
+      "households": 288,
+      "mean_score": 55.2993,
+      "ci_low": 53.1295,
+      "ci_high": 57.4691
+    }
+  ],
+  "regression": [
+    {
+      "trait": "Income under $35K (vs $125K and over)",
+      "effect_points": 12.6076,
+      "ci_low": 7.7346,
+      "ci_high": 17.4805,
+      "p_holm": 0.0
+    },
+    {
+      "trait": "Income $35K to $74K (vs $125K and over)",
+      "effect_points": 10.5654,
+      "ci_low": 6.1079,
+      "ci_high": 15.0228,
+      "p_holm": 0.0
+    },
+    {
+      "trait": "Income $75K to $124K (vs $125K and over)",
+      "effect_points": 5.8936,
+      "ci_low": 0.93,
+      "ci_high": 10.8573,
+      "p_holm": 0.0998
+    },
+    {
+      "trait": "Under 35 (vs 35 to 54)",
+      "effect_points": -4.1199,
+      "ci_low": -7.1192,
+      "ci_high": -1.1205,
+      "p_holm": 0.0497
+    },
+    {
+      "trait": "55 and over (vs 35 to 54)",
+      "effect_points": -2.0231,
+      "ci_low": -5.7953,
+      "ci_high": 1.749,
+      "p_holm": 0.8795
+    },
+    {
+      "trait": "Has kids",
+      "effect_points": 3.415,
+      "ci_low": 0.6798,
+      "ci_high": 6.1501,
+      "p_holm": 0.0864
+    },
+    {
+      "trait": "Two adults (vs one)",
+      "effect_points": 1.4419,
+      "ci_low": -1.2959,
+      "ci_high": 4.1796,
+      "p_holm": 0.8795
+    },
+    {
+      "trait": "Trips per week (doubling)",
+      "effect_points": 2.8078,
+      "ci_low": 0.1605,
+      "ci_high": 5.4551,
+      "p_holm": 0.1506
+    },
+    {
+      "trait": "Basket value (doubling)",
+      "effect_points": 0.3548,
+      "ci_low": -1.4888,
+      "ci_high": 2.1984,
+      "p_holm": 0.8795
+    }
+  ],
+  "median_spend_with_demographics": 2408.89,
+  "median_spend_without_demographics": 899.89,
+  "mean_score_with_demographics": 53.3892,
+  "mean_score_without_demographics": 47.5427
+}

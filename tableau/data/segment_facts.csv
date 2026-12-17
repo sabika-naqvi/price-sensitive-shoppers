@@ -1,0 +1,36 @@
+segment,segment_order,fact,fact_order,display
+Deal hunters,1,Share of households,1,20%
+Deal hunters,1,Extra units at 10% off,2,40%
+Deal hunters,1,Extra buying when promoted,3,101%
+Deal hunters,1,Redeemed a coupon,4,40%
+Deal hunters,1,Spending on discount,5,59%
+Deal hunters,1,Spending on home brand,6,26%
+Deal hunters,1,"Typical basket, US$",7,$31
+Frequent top-up shoppers,2,Share of households,1,14%
+Frequent top-up shoppers,2,Extra units at 10% off,2,25%
+Frequent top-up shoppers,2,Extra buying when promoted,3,61%
+Frequent top-up shoppers,2,Redeemed a coupon,4,30%
+Frequent top-up shoppers,2,Spending on discount,5,48%
+Frequent top-up shoppers,2,Spending on home brand,6,24%
+Frequent top-up shoppers,2,"Typical basket, US$",7,$19
+Home brand savers,3,Share of households,1,17%
+Home brand savers,3,Extra units at 10% off,2,26%
+Home brand savers,3,Extra buying when promoted,3,27%
+Home brand savers,3,Redeemed a coupon,4,9%
+Home brand savers,3,Spending on discount,5,51%
+Home brand savers,3,Spending on home brand,6,32%
+Home brand savers,3,"Typical basket, US$",7,$19
+Big-basket regulars,4,Share of households,1,28%
+Big-basket regulars,4,Extra units at 10% off,2,15%
+Big-basket regulars,4,Extra buying when promoted,3,32%
+Big-basket regulars,4,Redeemed a coupon,4,31%
+Big-basket regulars,4,Spending on discount,5,46%
+Big-basket regulars,4,Spending on home brand,6,17%
+Big-basket regulars,4,"Typical basket, US$",7,$49
+Full-price shoppers,5,Share of households,1,20%
+Full-price shoppers,5,Extra units at 10% off,2,15%
+Full-price shoppers,5,Extra buying when promoted,3,11%
+Full-price shoppers,5,Redeemed a coupon,4,8%
+Full-price shoppers,5,Spending on discount,5,37%
+Full-price shoppers,5,Spending on home brand,6,15%
+Full-price shoppers,5,"Typical basket, US$",7,$20

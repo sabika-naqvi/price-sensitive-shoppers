@@ -1,0 +1,6 @@
+-r requirements.txt
+jupyter
+nbconvert
+pytest
+ruff
+sqlglot
