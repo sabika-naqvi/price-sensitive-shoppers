@@ -1,41 +1,42 @@
 dataflow,measure,category_code,category_name,time_period,obs_value
-HSI_M,7,1,Goods,2023-10,39328.5
-HSI_M,7,1,Goods,2023-11,39501.5
-HSI_M,7,1,Goods,2023-12,38663.2
-HSI_M,7,1,Goods,2024-01,39467.4
-HSI_M,7,1,Goods,2024-02,39404.9
-HSI_M,7,1,Goods,2024-03,39219.7
-HSI_M,7,1,Goods,2024-04,39304.5
-HSI_M,7,1,Goods,2024-05,39314.1
-HSI_M,7,1,Goods,2024-06,39346.9
-HSI_M,7,1,Goods,2024-07,39034.2
-HSI_M,7,1,Goods,2024-08,39433.0
-HSI_M,7,1,Goods,2024-09,39146.9
-HSI_M,7,1,Goods,2024-10,39465.6
-HSI_M,7,1,Goods,2024-11,39848.0
-HSI_M,7,1,Goods,2024-12,39989.2
-HSI_M,7,1,Goods,2025-01,39901.5
-HSI_M,7,1,Goods,2025-02,40081.8
-HSI_M,7,1,Goods,2025-03,40318.6
-HSI_M,7,1,Goods,2025-04,39837.6
-HSI_M,7,1,Goods,2025-05,40225.7
-HSI_M,7,1,Goods,2025-06,40579.2
-HSI_M,7,1,Goods,2025-07,40337.8
-HSI_M,7,1,Goods,2025-08,40233.9
-HSI_M,7,1,Goods,2025-09,40586.5
-HSI_M,7,1,Goods,2025-10,41301.8
-HSI_M,7,1,Goods,2025-11,41723.5
-HSI_M,7,1,Goods,2025-12,41414.7
-HSI_M,7,1,Goods,2026-01,41331.4
-HSI_M,7,1,Goods,2026-02,41375.4
-HSI_M,7,1,Goods,2026-03,42651.2
-HSI_M,7,1,Goods,2026-04,42530.6
-HSI_M,7,1,Goods,2026-05,42544.5
-HSI_M,7,1,Goods,2026-06,42938.1
-HSI_M,7,1,Goods,2026-07,43172.1
-HSI_M,7,1,Goods,2026-08,43252.8
-HSI_M,7,1,Goods,2026-09,43300.9
-HSI_M,7,1,Goods,2026-10,43388.0
+CPI,3,10001,All groups CPI,2025-04,2.4
+CPI,3,10001,All groups CPI,2025-05,2.1
+CPI,3,10001,All groups CPI,2025-06,1.9
+CPI,3,10001,All groups CPI,2025-07,3.0
+CPI,3,10001,All groups CPI,2025-08,3.2
+CPI,3,10001,All groups CPI,2025-09,3.6
+CPI,3,10001,All groups CPI,2025-10,3.8
+CPI,3,10001,All groups CPI,2025-11,3.4
+CPI,3,10001,All groups CPI,2025-12,3.8
+CPI,3,10001,All groups CPI,2026-01,3.8
+CPI,3,10001,All groups CPI,2026-02,3.7
+CPI,3,10001,All groups CPI,2026-03,4.6
+CPI,3,10001,All groups CPI,2026-04,4.2
+CPI,3,10001,All groups CPI,2026-05,4.0
+CPI,3,10001,All groups CPI,2026-06,3.8
+CPI,3,10001,All groups CPI,2026-07,3.5
+CPI,3,10001,All groups CPI,2026-08,4.0
+CPI,3,10001,All groups CPI,2026-09,4.3
+CPI,3,10001,All groups CPI,2026-10,4.9
+CPI,3,20001,Food and non-alcoholic beverages,2025-04,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2025-05,2.9
+CPI,3,20001,Food and non-alcoholic beverages,2025-06,3.5
+CPI,3,20001,Food and non-alcoholic beverages,2025-07,3.1
+CPI,3,20001,Food and non-alcoholic beverages,2025-08,3.0
+CPI,3,20001,Food and non-alcoholic beverages,2025-09,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2025-10,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2025-11,3.3
+CPI,3,20001,Food and non-alcoholic beverages,2025-12,3.4
+CPI,3,20001,Food and non-alcoholic beverages,2026-01,3.1
+CPI,3,20001,Food and non-alcoholic beverages,2026-02,3.1
+CPI,3,20001,Food and non-alcoholic beverages,2026-03,3.1
+CPI,3,20001,Food and non-alcoholic beverages,2026-04,2.8
+CPI,3,20001,Food and non-alcoholic beverages,2026-05,3.3
+CPI,3,20001,Food and non-alcoholic beverages,2026-06,3.3
+CPI,3,20001,Food and non-alcoholic beverages,2026-07,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2026-08,3.0
+CPI,3,20001,Food and non-alcoholic beverages,2026-09,3.2
+CPI,3,20001,Food and non-alcoholic beverages,2026-10,3.5
 HSI_M,7,10,Food,2023-10,11060.1
 HSI_M,7,10,Food,2023-11,11073.4
 HSI_M,7,10,Food,2023-12,11079.2
@@ -73,339 +74,6 @@ HSI_M,7,10,Food,2026-07,12677.2
 HSI_M,7,10,Food,2026-08,12608.6
 HSI_M,7,10,Food,2026-09,12604.3
 HSI_M,7,10,Food,2026-10,12609.7
-HSI_M,7,15,Alcoholic beverages and tobacco,2023-10,3713.4
-HSI_M,7,15,Alcoholic beverages and tobacco,2023-11,3685.0
-HSI_M,7,15,Alcoholic beverages and tobacco,2023-12,3614.8
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-01,3640.7
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-02,3599.1
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-03,3613.7
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-04,3496.6
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-05,3508.0
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-06,3494.3
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-07,3462.7
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-08,3487.3
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-09,3389.8
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-10,3340.3
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-11,3378.9
-HSI_M,7,15,Alcoholic beverages and tobacco,2024-12,3324.6
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-01,3268.2
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-02,3221.1
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-03,3222.9
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-04,3064.1
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-05,2976.3
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-06,2888.4
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-07,2848.6
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-08,2821.3
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-09,2815.8
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-10,2836.9
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-11,2806.3
-HSI_M,7,15,Alcoholic beverages and tobacco,2025-12,2879.5
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-01,2839.5
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-02,2827.2
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-03,2824.8
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-04,2837.7
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-05,2864.2
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-06,2886.1
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-07,2921.4
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-08,2884.3
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-09,2867.9
-HSI_M,7,15,Alcoholic beverages and tobacco,2026-10,2881.5
-HSI_M,7,2,Services,2023-10,34228.5
-HSI_M,7,2,Services,2023-11,34492.0
-HSI_M,7,2,Services,2023-12,34834.4
-HSI_M,7,2,Services,2024-01,35249.7
-HSI_M,7,2,Services,2024-02,35096.2
-HSI_M,7,2,Services,2024-03,34857.2
-HSI_M,7,2,Services,2024-04,35203.0
-HSI_M,7,2,Services,2024-05,35242.6
-HSI_M,7,2,Services,2024-06,35297.1
-HSI_M,7,2,Services,2024-07,35357.1
-HSI_M,7,2,Services,2024-08,35609.1
-HSI_M,7,2,Services,2024-09,35788.4
-HSI_M,7,2,Services,2024-10,36333.3
-HSI_M,7,2,Services,2024-11,36307.6
-HSI_M,7,2,Services,2024-12,36525.2
-HSI_M,7,2,Services,2025-01,37069.3
-HSI_M,7,2,Services,2025-02,37095.5
-HSI_M,7,2,Services,2025-03,36968.8
-HSI_M,7,2,Services,2025-04,37513.1
-HSI_M,7,2,Services,2025-05,37909.1
-HSI_M,7,2,Services,2025-06,37713.9
-HSI_M,7,2,Services,2025-07,38138.6
-HSI_M,7,2,Services,2025-08,38350.4
-HSI_M,7,2,Services,2025-09,38310.6
-HSI_M,7,2,Services,2025-10,38700.3
-HSI_M,7,2,Services,2025-11,38982.6
-HSI_M,7,2,Services,2025-12,38921.7
-HSI_M,7,2,Services,2026-01,39289.8
-HSI_M,7,2,Services,2026-02,39442.4
-HSI_M,7,2,Services,2026-03,39555.5
-HSI_M,7,2,Services,2026-04,38890.0
-HSI_M,7,2,Services,2026-05,39837.1
-HSI_M,7,2,Services,2026-06,40118.2
-HSI_M,7,2,Services,2026-07,40694.1
-HSI_M,7,2,Services,2026-08,40552.3
-HSI_M,7,2,Services,2026-09,40964.4
-HSI_M,7,2,Services,2026-10,40936.6
-HSI_M,7,20,Clothing and footwear,2023-10,4108.1
-HSI_M,7,20,Clothing and footwear,2023-11,4183.9
-HSI_M,7,20,Clothing and footwear,2023-12,4096.5
-HSI_M,7,20,Clothing and footwear,2024-01,4203.3
-HSI_M,7,20,Clothing and footwear,2024-02,4165.4
-HSI_M,7,20,Clothing and footwear,2024-03,4093.5
-HSI_M,7,20,Clothing and footwear,2024-04,4133.6
-HSI_M,7,20,Clothing and footwear,2024-05,4113.4
-HSI_M,7,20,Clothing and footwear,2024-06,4141.8
-HSI_M,7,20,Clothing and footwear,2024-07,4077.1
-HSI_M,7,20,Clothing and footwear,2024-08,4206.8
-HSI_M,7,20,Clothing and footwear,2024-09,4101.7
-HSI_M,7,20,Clothing and footwear,2024-10,4185.0
-HSI_M,7,20,Clothing and footwear,2024-11,4232.2
-HSI_M,7,20,Clothing and footwear,2024-12,4284.2
-HSI_M,7,20,Clothing and footwear,2025-01,4224.2
-HSI_M,7,20,Clothing and footwear,2025-02,4234.5
-HSI_M,7,20,Clothing and footwear,2025-03,4228.2
-HSI_M,7,20,Clothing and footwear,2025-04,4097.0
-HSI_M,7,20,Clothing and footwear,2025-05,4258.1
-HSI_M,7,20,Clothing and footwear,2025-06,4330.2
-HSI_M,7,20,Clothing and footwear,2025-07,4273.2
-HSI_M,7,20,Clothing and footwear,2025-08,4294.7
-HSI_M,7,20,Clothing and footwear,2025-09,4291.0
-HSI_M,7,20,Clothing and footwear,2025-10,4465.0
-HSI_M,7,20,Clothing and footwear,2025-11,4537.1
-HSI_M,7,20,Clothing and footwear,2025-12,4427.4
-HSI_M,7,20,Clothing and footwear,2026-01,4441.9
-HSI_M,7,20,Clothing and footwear,2026-02,4445.1
-HSI_M,7,20,Clothing and footwear,2026-03,4497.6
-HSI_M,7,20,Clothing and footwear,2026-04,4394.8
-HSI_M,7,20,Clothing and footwear,2026-05,4510.6
-HSI_M,7,20,Clothing and footwear,2026-06,4482.8
-HSI_M,7,20,Clothing and footwear,2026-07,4542.8
-HSI_M,7,20,Clothing and footwear,2026-08,4489.8
-HSI_M,7,20,Clothing and footwear,2026-09,4484.0
-HSI_M,7,20,Clothing and footwear,2026-10,4473.0
-HSI_M,7,3,Discretionary,2023-10,47901.5
-HSI_M,7,3,Discretionary,2023-11,48442.3
-HSI_M,7,3,Discretionary,2023-12,47887.9
-HSI_M,7,3,Discretionary,2024-01,48997.8
-HSI_M,7,3,Discretionary,2024-02,48685.5
-HSI_M,7,3,Discretionary,2024-03,48345.3
-HSI_M,7,3,Discretionary,2024-04,48508.8
-HSI_M,7,3,Discretionary,2024-05,48537.9
-HSI_M,7,3,Discretionary,2024-06,48597.1
-HSI_M,7,3,Discretionary,2024-07,48312.4
-HSI_M,7,3,Discretionary,2024-08,48796.6
-HSI_M,7,3,Discretionary,2024-09,48719.4
-HSI_M,7,3,Discretionary,2024-10,49368.5
-HSI_M,7,3,Discretionary,2024-11,49592.4
-HSI_M,7,3,Discretionary,2024-12,49933.7
-HSI_M,7,3,Discretionary,2025-01,49947.4
-HSI_M,7,3,Discretionary,2025-02,50139.2
-HSI_M,7,3,Discretionary,2025-03,50165.8
-HSI_M,7,3,Discretionary,2025-04,50070.3
-HSI_M,7,3,Discretionary,2025-05,50730.9
-HSI_M,7,3,Discretionary,2025-06,50727.0
-HSI_M,7,3,Discretionary,2025-07,50827.1
-HSI_M,7,3,Discretionary,2025-08,50962.9
-HSI_M,7,3,Discretionary,2025-09,51069.8
-HSI_M,7,3,Discretionary,2025-10,51919.5
-HSI_M,7,3,Discretionary,2025-11,52492.1
-HSI_M,7,3,Discretionary,2025-12,52194.0
-HSI_M,7,3,Discretionary,2026-01,52291.4
-HSI_M,7,3,Discretionary,2026-02,52524.2
-HSI_M,7,3,Discretionary,2026-03,52896.4
-HSI_M,7,3,Discretionary,2026-04,52538.2
-HSI_M,7,3,Discretionary,2026-05,53600.3
-HSI_M,7,3,Discretionary,2026-06,54204.3
-HSI_M,7,3,Discretionary,2026-07,54732.8
-HSI_M,7,3,Discretionary,2026-08,54477.0
-HSI_M,7,3,Discretionary,2026-09,54628.7
-HSI_M,7,3,Discretionary,2026-10,54647.5
-HSI_M,7,30,Furnishings and household equipment,2023-10,4943.5
-HSI_M,7,30,Furnishings and household equipment,2023-11,5026.5
-HSI_M,7,30,Furnishings and household equipment,2023-12,4935.8
-HSI_M,7,30,Furnishings and household equipment,2024-01,5035.4
-HSI_M,7,30,Furnishings and household equipment,2024-02,5035.8
-HSI_M,7,30,Furnishings and household equipment,2024-03,4997.5
-HSI_M,7,30,Furnishings and household equipment,2024-04,5045.8
-HSI_M,7,30,Furnishings and household equipment,2024-05,5043.2
-HSI_M,7,30,Furnishings and household equipment,2024-06,5105.2
-HSI_M,7,30,Furnishings and household equipment,2024-07,4997.1
-HSI_M,7,30,Furnishings and household equipment,2024-08,5109.7
-HSI_M,7,30,Furnishings and household equipment,2024-09,5119.0
-HSI_M,7,30,Furnishings and household equipment,2024-10,5155.5
-HSI_M,7,30,Furnishings and household equipment,2024-11,5184.7
-HSI_M,7,30,Furnishings and household equipment,2024-12,5264.1
-HSI_M,7,30,Furnishings and household equipment,2025-01,5190.3
-HSI_M,7,30,Furnishings and household equipment,2025-02,5225.9
-HSI_M,7,30,Furnishings and household equipment,2025-03,5227.9
-HSI_M,7,30,Furnishings and household equipment,2025-04,5196.7
-HSI_M,7,30,Furnishings and household equipment,2025-05,5259.0
-HSI_M,7,30,Furnishings and household equipment,2025-06,5360.5
-HSI_M,7,30,Furnishings and household equipment,2025-07,5294.4
-HSI_M,7,30,Furnishings and household equipment,2025-08,5284.9
-HSI_M,7,30,Furnishings and household equipment,2025-09,5331.3
-HSI_M,7,30,Furnishings and household equipment,2025-10,5477.0
-HSI_M,7,30,Furnishings and household equipment,2025-11,5612.3
-HSI_M,7,30,Furnishings and household equipment,2025-12,5480.4
-HSI_M,7,30,Furnishings and household equipment,2026-01,5452.4
-HSI_M,7,30,Furnishings and household equipment,2026-02,5427.1
-HSI_M,7,30,Furnishings and household equipment,2026-03,5516.5
-HSI_M,7,30,Furnishings and household equipment,2026-04,5511.6
-HSI_M,7,30,Furnishings and household equipment,2026-05,5548.5
-HSI_M,7,30,Furnishings and household equipment,2026-06,5571.4
-HSI_M,7,30,Furnishings and household equipment,2026-07,5575.9
-HSI_M,7,30,Furnishings and household equipment,2026-08,5533.1
-HSI_M,7,30,Furnishings and household equipment,2026-09,5517.0
-HSI_M,7,30,Furnishings and household equipment,2026-10,5498.5
-HSI_M,7,35,Health,2023-10,8387.5
-HSI_M,7,35,Health,2023-11,8353.8
-HSI_M,7,35,Health,2023-12,8477.3
-HSI_M,7,35,Health,2024-01,8436.5
-HSI_M,7,35,Health,2024-02,8433.4
-HSI_M,7,35,Health,2024-03,8409.6
-HSI_M,7,35,Health,2024-04,8623.7
-HSI_M,7,35,Health,2024-05,8593.9
-HSI_M,7,35,Health,2024-06,8619.5
-HSI_M,7,35,Health,2024-07,8690.7
-HSI_M,7,35,Health,2024-08,8731.8
-HSI_M,7,35,Health,2024-09,8759.3
-HSI_M,7,35,Health,2024-10,8850.6
-HSI_M,7,35,Health,2024-11,8909.8
-HSI_M,7,35,Health,2024-12,8900.2
-HSI_M,7,35,Health,2025-01,9113.0
-HSI_M,7,35,Health,2025-02,9096.9
-HSI_M,7,35,Health,2025-03,9050.4
-HSI_M,7,35,Health,2025-04,9166.8
-HSI_M,7,35,Health,2025-05,9268.0
-HSI_M,7,35,Health,2025-06,9268.6
-HSI_M,7,35,Health,2025-07,9390.6
-HSI_M,7,35,Health,2025-08,9443.7
-HSI_M,7,35,Health,2025-09,9446.3
-HSI_M,7,35,Health,2025-10,9506.0
-HSI_M,7,35,Health,2025-11,9522.6
-HSI_M,7,35,Health,2025-12,9436.4
-HSI_M,7,35,Health,2026-01,9597.6
-HSI_M,7,35,Health,2026-02,9598.1
-HSI_M,7,35,Health,2026-03,9629.4
-HSI_M,7,35,Health,2026-04,9692.7
-HSI_M,7,35,Health,2026-05,9674.7
-HSI_M,7,35,Health,2026-06,9724.5
-HSI_M,7,35,Health,2026-07,9848.3
-HSI_M,7,35,Health,2026-08,9783.7
-HSI_M,7,35,Health,2026-09,9916.6
-HSI_M,7,35,Health,2026-10,9909.4
-HSI_M,7,4,Non Discretionary,2023-10,25655.4
-HSI_M,7,4,Non Discretionary,2023-11,25551.2
-HSI_M,7,4,Non Discretionary,2023-12,25609.6
-HSI_M,7,4,Non Discretionary,2024-01,25719.3
-HSI_M,7,4,Non Discretionary,2024-02,25815.5
-HSI_M,7,4,Non Discretionary,2024-03,25731.5
-HSI_M,7,4,Non Discretionary,2024-04,25998.7
-HSI_M,7,4,Non Discretionary,2024-05,26018.8
-HSI_M,7,4,Non Discretionary,2024-06,26046.8
-HSI_M,7,4,Non Discretionary,2024-07,26078.9
-HSI_M,7,4,Non Discretionary,2024-08,26245.4
-HSI_M,7,4,Non Discretionary,2024-09,26215.9
-HSI_M,7,4,Non Discretionary,2024-10,26430.4
-HSI_M,7,4,Non Discretionary,2024-11,26563.2
-HSI_M,7,4,Non Discretionary,2024-12,26580.7
-HSI_M,7,4,Non Discretionary,2025-01,27023.4
-HSI_M,7,4,Non Discretionary,2025-02,27038.2
-HSI_M,7,4,Non Discretionary,2025-03,27121.6
-HSI_M,7,4,Non Discretionary,2025-04,27280.4
-HSI_M,7,4,Non Discretionary,2025-05,27403.9
-HSI_M,7,4,Non Discretionary,2025-06,27566.1
-HSI_M,7,4,Non Discretionary,2025-07,27649.3
-HSI_M,7,4,Non Discretionary,2025-08,27621.4
-HSI_M,7,4,Non Discretionary,2025-09,27827.2
-HSI_M,7,4,Non Discretionary,2025-10,28082.6
-HSI_M,7,4,Non Discretionary,2025-11,28213.9
-HSI_M,7,4,Non Discretionary,2025-12,28142.4
-HSI_M,7,4,Non Discretionary,2026-01,28329.8
-HSI_M,7,4,Non Discretionary,2026-02,28293.5
-HSI_M,7,4,Non Discretionary,2026-03,29310.2
-HSI_M,7,4,Non Discretionary,2026-04,28882.4
-HSI_M,7,4,Non Discretionary,2026-05,28781.4
-HSI_M,7,4,Non Discretionary,2026-06,28851.9
-HSI_M,7,4,Non Discretionary,2026-07,29133.3
-HSI_M,7,4,Non Discretionary,2026-08,29328.1
-HSI_M,7,4,Non Discretionary,2026-09,29636.6
-HSI_M,7,4,Non Discretionary,2026-10,29677.1
-HSI_M,7,40,Transport,2023-10,12797.5
-HSI_M,7,40,Transport,2023-11,12744.1
-HSI_M,7,40,Transport,2023-12,12422.4
-HSI_M,7,40,Transport,2024-01,12674.7
-HSI_M,7,40,Transport,2024-02,13014.1
-HSI_M,7,40,Transport,2024-03,12868.3
-HSI_M,7,40,Transport,2024-04,12967.7
-HSI_M,7,40,Transport,2024-05,12826.3
-HSI_M,7,40,Transport,2024-06,12747.1
-HSI_M,7,40,Transport,2024-07,12796.6
-HSI_M,7,40,Transport,2024-08,12528.6
-HSI_M,7,40,Transport,2024-09,12561.8
-HSI_M,7,40,Transport,2024-10,12849.5
-HSI_M,7,40,Transport,2024-11,12834.1
-HSI_M,7,40,Transport,2024-12,12952.3
-HSI_M,7,40,Transport,2025-01,13053.2
-HSI_M,7,40,Transport,2025-02,12973.2
-HSI_M,7,40,Transport,2025-03,12958.7
-HSI_M,7,40,Transport,2025-04,12850.5
-HSI_M,7,40,Transport,2025-05,13154.1
-HSI_M,7,40,Transport,2025-06,13003.8
-HSI_M,7,40,Transport,2025-07,13072.0
-HSI_M,7,40,Transport,2025-08,13164.8
-HSI_M,7,40,Transport,2025-09,13145.3
-HSI_M,7,40,Transport,2025-10,13253.6
-HSI_M,7,40,Transport,2025-11,13347.5
-HSI_M,7,40,Transport,2025-12,13367.8
-HSI_M,7,40,Transport,2026-01,13402.6
-HSI_M,7,40,Transport,2026-02,13340.4
-HSI_M,7,40,Transport,2026-03,14095.7
-HSI_M,7,40,Transport,2026-04,13496.1
-HSI_M,7,40,Transport,2026-05,13679.6
-HSI_M,7,40,Transport,2026-06,14154.9
-HSI_M,7,40,Transport,2026-07,14195.5
-HSI_M,7,40,Transport,2026-08,14534.1
-HSI_M,7,40,Transport,2026-09,14681.9
-HSI_M,7,40,Transport,2026-10,14608.4
-HSI_M,7,50,Recreation and culture,2023-10,11511.6
-HSI_M,7,50,Recreation and culture,2023-11,11685.8
-HSI_M,7,50,Recreation and culture,2023-12,11659.2
-HSI_M,7,50,Recreation and culture,2024-01,12110.6
-HSI_M,7,50,Recreation and culture,2024-02,11635.9
-HSI_M,7,50,Recreation and culture,2024-03,11612.5
-HSI_M,7,50,Recreation and culture,2024-04,11692.7
-HSI_M,7,50,Recreation and culture,2024-05,11863.2
-HSI_M,7,50,Recreation and culture,2024-06,11736.0
-HSI_M,7,50,Recreation and culture,2024-07,11587.5
-HSI_M,7,50,Recreation and culture,2024-08,11853.7
-HSI_M,7,50,Recreation and culture,2024-09,11797.1
-HSI_M,7,50,Recreation and culture,2024-10,11928.3
-HSI_M,7,50,Recreation and culture,2024-11,12064.8
-HSI_M,7,50,Recreation and culture,2024-12,12087.1
-HSI_M,7,50,Recreation and culture,2025-01,12208.8
-HSI_M,7,50,Recreation and culture,2025-02,12321.5
-HSI_M,7,50,Recreation and culture,2025-03,12357.3
-HSI_M,7,50,Recreation and culture,2025-04,12462.8
-HSI_M,7,50,Recreation and culture,2025-05,12574.3
-HSI_M,7,50,Recreation and culture,2025-06,12680.5
-HSI_M,7,50,Recreation and culture,2025-07,12627.8
-HSI_M,7,50,Recreation and culture,2025-08,12576.9
-HSI_M,7,50,Recreation and culture,2025-09,12713.7
-HSI_M,7,50,Recreation and culture,2025-10,12789.0
-HSI_M,7,50,Recreation and culture,2025-11,13128.4
-HSI_M,7,50,Recreation and culture,2025-12,13024.3
-HSI_M,7,50,Recreation and culture,2026-01,13023.6
-HSI_M,7,50,Recreation and culture,2026-02,13171.8
-HSI_M,7,50,Recreation and culture,2026-03,13349.2
-HSI_M,7,50,Recreation and culture,2026-04,13338.3
-HSI_M,7,50,Recreation and culture,2026-05,13441.5
-HSI_M,7,50,Recreation and culture,2026-06,13597.3
-HSI_M,7,50,Recreation and culture,2026-07,13827.6
-HSI_M,7,50,Recreation and culture,2026-08,13611.8
-HSI_M,7,50,Recreation and culture,2026-09,13739.0
-HSI_M,7,50,Recreation and culture,2026-10,13973.4
 HSI_M,7,60,"Hotels, cafes and restaurants",2023-10,10057.6
 HSI_M,7,60,"Hotels, cafes and restaurants",2023-11,10131.6
 HSI_M,7,60,"Hotels, cafes and restaurants",2023-12,10116.2
@@ -443,43 +111,6 @@ HSI_M,7,60,"Hotels, cafes and restaurants",2026-07,11634.0
 HSI_M,7,60,"Hotels, cafes and restaurants",2026-08,11695.6
 HSI_M,7,60,"Hotels, cafes and restaurants",2026-09,11751.0
 HSI_M,7,60,"Hotels, cafes and restaurants",2026-10,11697.9
-HSI_M,7,65,Miscellaneous goods and services,2023-10,6977.5
-HSI_M,7,65,Miscellaneous goods and services,2023-11,7109.4
-HSI_M,7,65,Miscellaneous goods and services,2023-12,7096.2
-HSI_M,7,65,Miscellaneous goods and services,2024-01,7122.9
-HSI_M,7,65,Miscellaneous goods and services,2024-02,7085.5
-HSI_M,7,65,Miscellaneous goods and services,2024-03,7023.9
-HSI_M,7,65,Miscellaneous goods and services,2024-04,7262.1
-HSI_M,7,65,Miscellaneous goods and services,2024-05,7191.1
-HSI_M,7,65,Miscellaneous goods and services,2024-06,7301.9
-HSI_M,7,65,Miscellaneous goods and services,2024-07,7329.5
-HSI_M,7,65,Miscellaneous goods and services,2024-08,7361.1
-HSI_M,7,65,Miscellaneous goods and services,2024-09,7361.3
-HSI_M,7,65,Miscellaneous goods and services,2024-10,7463.9
-HSI_M,7,65,Miscellaneous goods and services,2024-11,7452.7
-HSI_M,7,65,Miscellaneous goods and services,2024-12,7564.8
-HSI_M,7,65,Miscellaneous goods and services,2025-01,7653.0
-HSI_M,7,65,Miscellaneous goods and services,2025-02,7696.5
-HSI_M,7,65,Miscellaneous goods and services,2025-03,7706.0
-HSI_M,7,65,Miscellaneous goods and services,2025-04,7719.9
-HSI_M,7,65,Miscellaneous goods and services,2025-05,7833.2
-HSI_M,7,65,Miscellaneous goods and services,2025-06,7904.0
-HSI_M,7,65,Miscellaneous goods and services,2025-07,8018.3
-HSI_M,7,65,Miscellaneous goods and services,2025-08,8068.2
-HSI_M,7,65,Miscellaneous goods and services,2025-09,8078.5
-HSI_M,7,65,Miscellaneous goods and services,2025-10,8230.7
-HSI_M,7,65,Miscellaneous goods and services,2025-11,8200.6
-HSI_M,7,65,Miscellaneous goods and services,2025-12,8156.1
-HSI_M,7,65,Miscellaneous goods and services,2026-01,8361.6
-HSI_M,7,65,Miscellaneous goods and services,2026-02,8328.8
-HSI_M,7,65,Miscellaneous goods and services,2026-03,8477.5
-HSI_M,7,65,Miscellaneous goods and services,2026-04,8410.5
-HSI_M,7,65,Miscellaneous goods and services,2026-05,8592.2
-HSI_M,7,65,Miscellaneous goods and services,2026-06,8544.2
-HSI_M,7,65,Miscellaneous goods and services,2026-07,8643.5
-HSI_M,7,65,Miscellaneous goods and services,2026-08,8664.0
-HSI_M,7,65,Miscellaneous goods and services,2026-09,8703.5
-HSI_M,7,65,Miscellaneous goods and services,2026-10,8672.7
 HSI_M,7,TOT,Total,2023-10,73556.9
 HSI_M,7,TOT,Total,2023-11,73993.5
 HSI_M,7,TOT,Total,2023-12,73497.6
@@ -517,551 +148,21 @@ HSI_M,7,TOT,Total,2026-07,83866.2
 HSI_M,7,TOT,Total,2026-08,83805.1
 HSI_M,7,TOT,Total,2026-09,84265.3
 HSI_M,7,TOT,Total,2026-10,84324.6
-HSI_M,9,1,Goods,2023-10,1.3
-HSI_M,9,1,Goods,2023-11,1.6
-HSI_M,9,1,Goods,2023-12,-0.4
-HSI_M,9,1,Goods,2024-01,0.6
-HSI_M,9,1,Goods,2024-02,1.0
-HSI_M,9,1,Goods,2024-03,2.0
-HSI_M,9,1,Goods,2024-04,-0.1
-HSI_M,9,1,Goods,2024-05,0.5
-HSI_M,9,1,Goods,2024-06,1.2
-HSI_M,9,1,Goods,2024-07,0.5
-HSI_M,9,1,Goods,2024-08,0.6
-HSI_M,9,1,Goods,2024-09,-2.1
-HSI_M,9,1,Goods,2024-10,0.3
-HSI_M,9,1,Goods,2024-11,0.9
-HSI_M,9,1,Goods,2024-12,3.4
-HSI_M,9,1,Goods,2025-01,1.1
-HSI_M,9,1,Goods,2025-02,1.7
-HSI_M,9,1,Goods,2025-03,2.8
-HSI_M,9,1,Goods,2025-04,1.4
-HSI_M,9,1,Goods,2025-05,2.3
-HSI_M,9,1,Goods,2025-06,3.1
-HSI_M,9,1,Goods,2025-07,3.3
-HSI_M,9,1,Goods,2025-08,2.0
-HSI_M,9,1,Goods,2025-09,3.7
-HSI_M,9,1,Goods,2025-10,4.7
-HSI_M,9,1,Goods,2025-11,4.7
-HSI_M,9,1,Goods,2025-12,3.6
-HSI_M,9,1,Goods,2026-01,3.6
-HSI_M,9,1,Goods,2026-02,3.2
-HSI_M,9,1,Goods,2026-03,5.8
-HSI_M,9,1,Goods,2026-04,6.8
-HSI_M,9,1,Goods,2026-05,5.8
-HSI_M,9,1,Goods,2026-06,5.8
-HSI_M,9,1,Goods,2026-07,7.0
-HSI_M,9,1,Goods,2026-08,7.5
-HSI_M,9,1,Goods,2026-09,6.7
-HSI_M,9,1,Goods,2026-10,5.1
-HSI_M,9,10,Food,2023-10,5.4
-HSI_M,9,10,Food,2023-11,4.5
-HSI_M,9,10,Food,2023-12,3.2
-HSI_M,9,10,Food,2024-01,3.8
-HSI_M,9,10,Food,2024-02,2.4
-HSI_M,9,10,Food,2024-03,4.3
-HSI_M,9,10,Food,2024-04,1.4
-HSI_M,9,10,Food,2024-05,1.7
-HSI_M,9,10,Food,2024-06,2.3
-HSI_M,9,10,Food,2024-07,2.3
-HSI_M,9,10,Food,2024-08,4.3
-HSI_M,9,10,Food,2024-09,2.7
-HSI_M,9,10,Food,2024-10,3.4
-HSI_M,9,10,Food,2024-11,3.8
-HSI_M,9,10,Food,2024-12,3.5
-HSI_M,9,10,Food,2025-01,3.3
-HSI_M,9,10,Food,2025-02,4.6
-HSI_M,9,10,Food,2025-03,6.9
-HSI_M,9,10,Food,2025-04,6.8
-HSI_M,9,10,Food,2025-05,6.2
-HSI_M,9,10,Food,2025-06,7.1
-HSI_M,9,10,Food,2025-07,7.1
-HSI_M,9,10,Food,2025-08,5.5
-HSI_M,9,10,Food,2025-09,6.6
-HSI_M,9,10,Food,2025-10,6.7
-HSI_M,9,10,Food,2025-11,6.5
-HSI_M,9,10,Food,2025-12,6.5
-HSI_M,9,10,Food,2026-01,5.8
-HSI_M,9,10,Food,2026-02,5.9
-HSI_M,9,10,Food,2026-03,6.0
-HSI_M,9,10,Food,2026-04,4.7
-HSI_M,9,10,Food,2026-05,5.9
-HSI_M,9,10,Food,2026-06,4.8
-HSI_M,9,10,Food,2026-07,6.1
-HSI_M,9,10,Food,2026-08,5.6
-HSI_M,9,10,Food,2026-09,4.3
-HSI_M,9,10,Food,2026-10,3.4
-HSI_M,9,15,Alcoholic beverages and tobacco,2023-10,-6.1
-HSI_M,9,15,Alcoholic beverages and tobacco,2023-11,-5.9
-HSI_M,9,15,Alcoholic beverages and tobacco,2023-12,-6.4
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-01,-7.3
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-02,-8.4
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-03,-6.1
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-04,-10.0
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-05,-8.0
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-06,-8.6
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-07,-8.6
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-08,-8.1
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-09,-11.9
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-10,-10.0
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-11,-8.3
-HSI_M,9,15,Alcoholic beverages and tobacco,2024-12,-8.0
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-01,-10.2
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-02,-10.5
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-03,-10.8
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-04,-12.4
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-05,-15.2
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-06,-17.3
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-07,-17.7
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-08,-19.1
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-09,-16.9
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-10,-15.1
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-11,-16.9
-HSI_M,9,15,Alcoholic beverages and tobacco,2025-12,-13.4
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-01,-13.1
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-02,-12.2
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-03,-12.4
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-04,-7.4
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-05,-3.8
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-06,-0.1
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-07,2.6
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-08,2.2
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-09,1.9
-HSI_M,9,15,Alcoholic beverages and tobacco,2026-10,1.6
-HSI_M,9,2,Services,2023-10,6.2
-HSI_M,9,2,Services,2023-11,8.5
-HSI_M,9,2,Services,2023-12,8.8
-HSI_M,9,2,Services,2024-01,8.0
-HSI_M,9,2,Services,2024-02,6.1
-HSI_M,9,2,Services,2024-03,4.4
-HSI_M,9,2,Services,2024-04,5.6
-HSI_M,9,2,Services,2024-05,5.1
-HSI_M,9,2,Services,2024-06,4.7
-HSI_M,9,2,Services,2024-07,4.3
-HSI_M,9,2,Services,2024-08,4.5
-HSI_M,9,2,Services,2024-09,4.1
-HSI_M,9,2,Services,2024-10,6.1
-HSI_M,9,2,Services,2024-11,5.3
-HSI_M,9,2,Services,2024-12,4.9
-HSI_M,9,2,Services,2025-01,5.2
-HSI_M,9,2,Services,2025-02,5.7
-HSI_M,9,2,Services,2025-03,6.1
-HSI_M,9,2,Services,2025-04,6.6
-HSI_M,9,2,Services,2025-05,7.6
-HSI_M,9,2,Services,2025-06,6.8
-HSI_M,9,2,Services,2025-07,7.9
-HSI_M,9,2,Services,2025-08,7.7
-HSI_M,9,2,Services,2025-09,7.0
-HSI_M,9,2,Services,2025-10,6.5
-HSI_M,9,2,Services,2025-11,7.4
-HSI_M,9,2,Services,2025-12,6.6
-HSI_M,9,2,Services,2026-01,6.0
-HSI_M,9,2,Services,2026-02,6.3
-HSI_M,9,2,Services,2026-03,7.0
-HSI_M,9,2,Services,2026-04,3.7
-HSI_M,9,2,Services,2026-05,5.1
-HSI_M,9,2,Services,2026-06,6.4
-HSI_M,9,2,Services,2026-07,6.7
-HSI_M,9,2,Services,2026-08,5.7
-HSI_M,9,2,Services,2026-09,6.9
-HSI_M,9,2,Services,2026-10,5.8
-HSI_M,9,20,Clothing and footwear,2023-10,-1.4
-HSI_M,9,20,Clothing and footwear,2023-11,0.0
-HSI_M,9,20,Clothing and footwear,2023-12,-1.2
-HSI_M,9,20,Clothing and footwear,2024-01,-0.5
-HSI_M,9,20,Clothing and footwear,2024-02,-0.5
-HSI_M,9,20,Clothing and footwear,2024-03,-1.4
-HSI_M,9,20,Clothing and footwear,2024-04,-2.4
-HSI_M,9,20,Clothing and footwear,2024-05,-2.8
-HSI_M,9,20,Clothing and footwear,2024-06,0.3
-HSI_M,9,20,Clothing and footwear,2024-07,-1.3
-HSI_M,9,20,Clothing and footwear,2024-08,2.8
-HSI_M,9,20,Clothing and footwear,2024-09,-1.9
-HSI_M,9,20,Clothing and footwear,2024-10,1.9
-HSI_M,9,20,Clothing and footwear,2024-11,1.2
-HSI_M,9,20,Clothing and footwear,2024-12,4.6
-HSI_M,9,20,Clothing and footwear,2025-01,0.5
-HSI_M,9,20,Clothing and footwear,2025-02,1.7
-HSI_M,9,20,Clothing and footwear,2025-03,3.3
-HSI_M,9,20,Clothing and footwear,2025-04,-0.9
-HSI_M,9,20,Clothing and footwear,2025-05,3.5
-HSI_M,9,20,Clothing and footwear,2025-06,4.5
-HSI_M,9,20,Clothing and footwear,2025-07,4.8
-HSI_M,9,20,Clothing and footwear,2025-08,2.1
-HSI_M,9,20,Clothing and footwear,2025-09,4.6
-HSI_M,9,20,Clothing and footwear,2025-10,6.7
-HSI_M,9,20,Clothing and footwear,2025-11,7.2
-HSI_M,9,20,Clothing and footwear,2025-12,3.3
-HSI_M,9,20,Clothing and footwear,2026-01,5.2
-HSI_M,9,20,Clothing and footwear,2026-02,5.0
-HSI_M,9,20,Clothing and footwear,2026-03,6.4
-HSI_M,9,20,Clothing and footwear,2026-04,7.3
-HSI_M,9,20,Clothing and footwear,2026-05,5.9
-HSI_M,9,20,Clothing and footwear,2026-06,3.5
-HSI_M,9,20,Clothing and footwear,2026-07,6.3
-HSI_M,9,20,Clothing and footwear,2026-08,4.5
-HSI_M,9,20,Clothing and footwear,2026-09,4.5
-HSI_M,9,20,Clothing and footwear,2026-10,0.2
-HSI_M,9,3,Discretionary,2023-10,2.1
-HSI_M,9,3,Discretionary,2023-11,4.7
-HSI_M,9,3,Discretionary,2023-12,3.1
-HSI_M,9,3,Discretionary,2024-01,3.4
-HSI_M,9,3,Discretionary,2024-02,2.9
-HSI_M,9,3,Discretionary,2024-03,2.2
-HSI_M,9,3,Discretionary,2024-04,1.3
-HSI_M,9,3,Discretionary,2024-05,1.9
-HSI_M,9,3,Discretionary,2024-06,2.2
-HSI_M,9,3,Discretionary,2024-07,1.4
-HSI_M,9,3,Discretionary,2024-08,1.5
-HSI_M,9,3,Discretionary,2024-09,-0.2
-HSI_M,9,3,Discretionary,2024-10,3.1
-HSI_M,9,3,Discretionary,2024-11,2.4
-HSI_M,9,3,Discretionary,2024-12,4.3
-HSI_M,9,3,Discretionary,2025-01,1.9
-HSI_M,9,3,Discretionary,2025-02,3.0
-HSI_M,9,3,Discretionary,2025-03,3.8
-HSI_M,9,3,Discretionary,2025-04,3.2
-HSI_M,9,3,Discretionary,2025-05,4.5
-HSI_M,9,3,Discretionary,2025-06,4.4
-HSI_M,9,3,Discretionary,2025-07,5.2
-HSI_M,9,3,Discretionary,2025-08,4.4
-HSI_M,9,3,Discretionary,2025-09,4.8
-HSI_M,9,3,Discretionary,2025-10,5.2
-HSI_M,9,3,Discretionary,2025-11,5.8
-HSI_M,9,3,Discretionary,2025-12,4.5
-HSI_M,9,3,Discretionary,2026-01,4.7
-HSI_M,9,3,Discretionary,2026-02,4.8
-HSI_M,9,3,Discretionary,2026-03,5.4
-HSI_M,9,3,Discretionary,2026-04,4.9
-HSI_M,9,3,Discretionary,2026-05,5.7
-HSI_M,9,3,Discretionary,2026-06,6.9
-HSI_M,9,3,Discretionary,2026-07,7.7
-HSI_M,9,3,Discretionary,2026-08,6.9
-HSI_M,9,3,Discretionary,2026-09,7.0
-HSI_M,9,3,Discretionary,2026-10,5.3
-HSI_M,9,30,Furnishings and household equipment,2023-10,-3.3
-HSI_M,9,30,Furnishings and household equipment,2023-11,-0.9
-HSI_M,9,30,Furnishings and household equipment,2023-12,-2.8
-HSI_M,9,30,Furnishings and household equipment,2024-01,-1.3
-HSI_M,9,30,Furnishings and household equipment,2024-02,-0.6
-HSI_M,9,30,Furnishings and household equipment,2024-03,-0.2
-HSI_M,9,30,Furnishings and household equipment,2024-04,0.4
-HSI_M,9,30,Furnishings and household equipment,2024-05,0.9
-HSI_M,9,30,Furnishings and household equipment,2024-06,3.3
-HSI_M,9,30,Furnishings and household equipment,2024-07,1.6
-HSI_M,9,30,Furnishings and household equipment,2024-08,3.3
-HSI_M,9,30,Furnishings and household equipment,2024-09,1.4
-HSI_M,9,30,Furnishings and household equipment,2024-10,4.3
-HSI_M,9,30,Furnishings and household equipment,2024-11,3.1
-HSI_M,9,30,Furnishings and household equipment,2024-12,6.6
-HSI_M,9,30,Furnishings and household equipment,2025-01,3.1
-HSI_M,9,30,Furnishings and household equipment,2025-02,3.8
-HSI_M,9,30,Furnishings and household equipment,2025-03,4.6
-HSI_M,9,30,Furnishings and household equipment,2025-04,3.0
-HSI_M,9,30,Furnishings and household equipment,2025-05,4.3
-HSI_M,9,30,Furnishings and household equipment,2025-06,5.0
-HSI_M,9,30,Furnishings and household equipment,2025-07,5.9
-HSI_M,9,30,Furnishings and household equipment,2025-08,3.4
-HSI_M,9,30,Furnishings and household equipment,2025-09,4.1
-HSI_M,9,30,Furnishings and household equipment,2025-10,6.2
-HSI_M,9,30,Furnishings and household equipment,2025-11,8.2
-HSI_M,9,30,Furnishings and household equipment,2025-12,4.1
-HSI_M,9,30,Furnishings and household equipment,2026-01,5.1
-HSI_M,9,30,Furnishings and household equipment,2026-02,3.9
-HSI_M,9,30,Furnishings and household equipment,2026-03,5.5
-HSI_M,9,30,Furnishings and household equipment,2026-04,6.1
-HSI_M,9,30,Furnishings and household equipment,2026-05,5.5
-HSI_M,9,30,Furnishings and household equipment,2026-06,3.9
-HSI_M,9,30,Furnishings and household equipment,2026-07,5.3
-HSI_M,9,30,Furnishings and household equipment,2026-08,4.7
-HSI_M,9,30,Furnishings and household equipment,2026-09,3.5
-HSI_M,9,30,Furnishings and household equipment,2026-10,0.4
-HSI_M,9,35,Health,2023-10,5.2
-HSI_M,9,35,Health,2023-11,4.1
-HSI_M,9,35,Health,2023-12,6.5
-HSI_M,9,35,Health,2024-01,6.0
-HSI_M,9,35,Health,2024-02,4.1
-HSI_M,9,35,Health,2024-03,3.2
-HSI_M,9,35,Health,2024-04,6.6
-HSI_M,9,35,Health,2024-05,4.1
-HSI_M,9,35,Health,2024-06,4.4
-HSI_M,9,35,Health,2024-07,5.6
-HSI_M,9,35,Health,2024-08,4.8
-HSI_M,9,35,Health,2024-09,5.8
-HSI_M,9,35,Health,2024-10,5.5
-HSI_M,9,35,Health,2024-11,6.7
-HSI_M,9,35,Health,2024-12,5.0
-HSI_M,9,35,Health,2025-01,8.0
-HSI_M,9,35,Health,2025-02,7.9
-HSI_M,9,35,Health,2025-03,7.6
-HSI_M,9,35,Health,2025-04,6.3
-HSI_M,9,35,Health,2025-05,7.8
-HSI_M,9,35,Health,2025-06,7.5
-HSI_M,9,35,Health,2025-07,8.1
-HSI_M,9,35,Health,2025-08,8.2
-HSI_M,9,35,Health,2025-09,7.8
-HSI_M,9,35,Health,2025-10,7.4
-HSI_M,9,35,Health,2025-11,6.9
-HSI_M,9,35,Health,2025-12,6.0
-HSI_M,9,35,Health,2026-01,5.3
-HSI_M,9,35,Health,2026-02,5.5
-HSI_M,9,35,Health,2026-03,6.4
-HSI_M,9,35,Health,2026-04,5.7
-HSI_M,9,35,Health,2026-05,4.4
-HSI_M,9,35,Health,2026-06,4.9
-HSI_M,9,35,Health,2026-07,4.9
-HSI_M,9,35,Health,2026-08,3.6
-HSI_M,9,35,Health,2026-09,5.0
-HSI_M,9,35,Health,2026-10,4.2
-HSI_M,9,4,Non Discretionary,2023-10,6.1
-HSI_M,9,4,Non Discretionary,2023-11,4.7
-HSI_M,9,4,Non Discretionary,2023-12,5.0
-HSI_M,9,4,Non Discretionary,2024-01,5.1
-HSI_M,9,4,Non Discretionary,2024-02,4.3
-HSI_M,9,4,Non Discretionary,2024-03,4.8
-HSI_M,9,4,Non Discretionary,2024-04,4.9
-HSI_M,9,4,Non Discretionary,2024-05,4.0
-HSI_M,9,4,Non Discretionary,2024-06,4.0
-HSI_M,9,4,Non Discretionary,2024-07,4.1
-HSI_M,9,4,Non Discretionary,2024-08,4.2
-HSI_M,9,4,Non Discretionary,2024-09,2.6
-HSI_M,9,4,Non Discretionary,2024-10,3.0
-HSI_M,9,4,Non Discretionary,2024-11,4.0
-HSI_M,9,4,Non Discretionary,2024-12,3.8
-HSI_M,9,4,Non Discretionary,2025-01,5.1
-HSI_M,9,4,Non Discretionary,2025-02,4.7
-HSI_M,9,4,Non Discretionary,2025-03,5.4
-HSI_M,9,4,Non Discretionary,2025-04,4.9
-HSI_M,9,4,Non Discretionary,2025-05,5.3
-HSI_M,9,4,Non Discretionary,2025-06,5.8
-HSI_M,9,4,Non Discretionary,2025-07,6.0
-HSI_M,9,4,Non Discretionary,2025-08,5.2
-HSI_M,9,4,Non Discretionary,2025-09,6.1
-HSI_M,9,4,Non Discretionary,2025-10,6.3
-HSI_M,9,4,Non Discretionary,2025-11,6.2
-HSI_M,9,4,Non Discretionary,2025-12,5.9
-HSI_M,9,4,Non Discretionary,2026-01,4.8
-HSI_M,9,4,Non Discretionary,2026-02,4.6
-HSI_M,9,4,Non Discretionary,2026-03,8.1
-HSI_M,9,4,Non Discretionary,2026-04,5.9
-HSI_M,9,4,Non Discretionary,2026-05,5.0
-HSI_M,9,4,Non Discretionary,2026-06,4.7
-HSI_M,9,4,Non Discretionary,2026-07,5.4
-HSI_M,9,4,Non Discretionary,2026-08,6.2
-HSI_M,9,4,Non Discretionary,2026-09,6.5
-HSI_M,9,4,Non Discretionary,2026-10,5.7
-HSI_M,9,40,Transport,2023-10,11.6
-HSI_M,9,40,Transport,2023-11,11.0
-HSI_M,9,40,Transport,2023-12,9.5
-HSI_M,9,40,Transport,2024-01,7.7
-HSI_M,9,40,Transport,2024-02,10.5
-HSI_M,9,40,Transport,2024-03,8.1
-HSI_M,9,40,Transport,2024-04,7.1
-HSI_M,9,40,Transport,2024-05,6.4
-HSI_M,9,40,Transport,2024-06,5.4
-HSI_M,9,40,Transport,2024-07,3.2
-HSI_M,9,40,Transport,2024-08,-1.3
-HSI_M,9,40,Transport,2024-09,-4.1
-HSI_M,9,40,Transport,2024-10,0.4
-HSI_M,9,40,Transport,2024-11,0.7
-HSI_M,9,40,Transport,2024-12,4.3
-HSI_M,9,40,Transport,2025-01,3.0
-HSI_M,9,40,Transport,2025-02,-0.3
-HSI_M,9,40,Transport,2025-03,0.7
-HSI_M,9,40,Transport,2025-04,-0.9
-HSI_M,9,40,Transport,2025-05,2.6
-HSI_M,9,40,Transport,2025-06,2.0
-HSI_M,9,40,Transport,2025-07,2.2
-HSI_M,9,40,Transport,2025-08,5.1
-HSI_M,9,40,Transport,2025-09,4.6
-HSI_M,9,40,Transport,2025-10,3.1
-HSI_M,9,40,Transport,2025-11,4.0
-HSI_M,9,40,Transport,2025-12,3.2
-HSI_M,9,40,Transport,2026-01,2.7
-HSI_M,9,40,Transport,2026-02,2.8
-HSI_M,9,40,Transport,2026-03,8.8
-HSI_M,9,40,Transport,2026-04,5.0
-HSI_M,9,40,Transport,2026-05,4.0
-HSI_M,9,40,Transport,2026-06,8.9
-HSI_M,9,40,Transport,2026-07,8.6
-HSI_M,9,40,Transport,2026-08,10.4
-HSI_M,9,40,Transport,2026-09,11.7
-HSI_M,9,40,Transport,2026-10,10.2
-HSI_M,9,50,Recreation and culture,2023-10,-3.8
-HSI_M,9,50,Recreation and culture,2023-11,1.6
-HSI_M,9,50,Recreation and culture,2023-12,-1.5
-HSI_M,9,50,Recreation and culture,2024-01,3.4
-HSI_M,9,50,Recreation and culture,2024-02,0.0
-HSI_M,9,50,Recreation and culture,2024-03,0.0
-HSI_M,9,50,Recreation and culture,2024-04,-0.4
-HSI_M,9,50,Recreation and culture,2024-05,1.9
-HSI_M,9,50,Recreation and culture,2024-06,1.0
-HSI_M,9,50,Recreation and culture,2024-07,0.4
-HSI_M,9,50,Recreation and culture,2024-08,1.9
-HSI_M,9,50,Recreation and culture,2024-09,0.7
-HSI_M,9,50,Recreation and culture,2024-10,3.6
-HSI_M,9,50,Recreation and culture,2024-11,3.2
-HSI_M,9,50,Recreation and culture,2024-12,3.7
-HSI_M,9,50,Recreation and culture,2025-01,0.8
-HSI_M,9,50,Recreation and culture,2025-02,5.9
-HSI_M,9,50,Recreation and culture,2025-03,6.4
-HSI_M,9,50,Recreation and culture,2025-04,6.6
-HSI_M,9,50,Recreation and culture,2025-05,6.0
-HSI_M,9,50,Recreation and culture,2025-06,8.0
-HSI_M,9,50,Recreation and culture,2025-07,9.0
-HSI_M,9,50,Recreation and culture,2025-08,6.1
-HSI_M,9,50,Recreation and culture,2025-09,7.8
-HSI_M,9,50,Recreation and culture,2025-10,7.2
-HSI_M,9,50,Recreation and culture,2025-11,8.8
-HSI_M,9,50,Recreation and culture,2025-12,7.8
-HSI_M,9,50,Recreation and culture,2026-01,6.7
-HSI_M,9,50,Recreation and culture,2026-02,6.9
-HSI_M,9,50,Recreation and culture,2026-03,8.0
-HSI_M,9,50,Recreation and culture,2026-04,7.0
-HSI_M,9,50,Recreation and culture,2026-05,6.9
-HSI_M,9,50,Recreation and culture,2026-06,7.2
-HSI_M,9,50,Recreation and culture,2026-07,9.5
-HSI_M,9,50,Recreation and culture,2026-08,8.2
-HSI_M,9,50,Recreation and culture,2026-09,8.1
-HSI_M,9,50,Recreation and culture,2026-10,9.3
-HSI_M,9,60,"Hotels, cafes and restaurants",2023-10,11.6
-HSI_M,9,60,"Hotels, cafes and restaurants",2023-11,12.4
-HSI_M,9,60,"Hotels, cafes and restaurants",2023-12,9.9
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-01,7.1
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-02,8.9
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-03,7.5
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-04,4.7
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-05,5.0
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-06,4.5
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-07,3.6
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-08,4.6
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-09,3.6
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-10,5.3
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-11,4.6
-HSI_M,9,60,"Hotels, cafes and restaurants",2024-12,5.4
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-01,3.8
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-02,3.5
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-03,3.0
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-04,7.4
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-05,6.9
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-06,5.5
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-07,6.9
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-08,5.2
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-09,4.6
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-10,6.2
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-11,6.6
-HSI_M,9,60,"Hotels, cafes and restaurants",2025-12,6.4
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-01,5.3
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-02,5.4
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-03,5.3
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-04,3.6
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-05,5.1
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-06,6.0
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-07,5.7
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-08,6.4
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-09,6.9
-HSI_M,9,60,"Hotels, cafes and restaurants",2026-10,4.0
-HSI_M,9,65,Miscellaneous goods and services,2023-10,0.8
-HSI_M,9,65,Miscellaneous goods and services,2023-11,3.3
-HSI_M,9,65,Miscellaneous goods and services,2023-12,6.0
-HSI_M,9,65,Miscellaneous goods and services,2024-01,5.3
-HSI_M,9,65,Miscellaneous goods and services,2024-02,1.9
-HSI_M,9,65,Miscellaneous goods and services,2024-03,2.1
-HSI_M,9,65,Miscellaneous goods and services,2024-04,5.4
-HSI_M,9,65,Miscellaneous goods and services,2024-05,4.0
-HSI_M,9,65,Miscellaneous goods and services,2024-06,5.3
-HSI_M,9,65,Miscellaneous goods and services,2024-07,6.7
-HSI_M,9,65,Miscellaneous goods and services,2024-08,6.3
-HSI_M,9,65,Miscellaneous goods and services,2024-09,5.2
-HSI_M,9,65,Miscellaneous goods and services,2024-10,7.0
-HSI_M,9,65,Miscellaneous goods and services,2024-11,4.8
-HSI_M,9,65,Miscellaneous goods and services,2024-12,6.6
-HSI_M,9,65,Miscellaneous goods and services,2025-01,7.4
-HSI_M,9,65,Miscellaneous goods and services,2025-02,8.6
-HSI_M,9,65,Miscellaneous goods and services,2025-03,9.7
-HSI_M,9,65,Miscellaneous goods and services,2025-04,6.3
-HSI_M,9,65,Miscellaneous goods and services,2025-05,8.9
-HSI_M,9,65,Miscellaneous goods and services,2025-06,8.2
-HSI_M,9,65,Miscellaneous goods and services,2025-07,9.4
-HSI_M,9,65,Miscellaneous goods and services,2025-08,9.6
-HSI_M,9,65,Miscellaneous goods and services,2025-09,9.7
-HSI_M,9,65,Miscellaneous goods and services,2025-10,10.3
-HSI_M,9,65,Miscellaneous goods and services,2025-11,10.0
-HSI_M,9,65,Miscellaneous goods and services,2025-12,7.8
-HSI_M,9,65,Miscellaneous goods and services,2026-01,9.3
-HSI_M,9,65,Miscellaneous goods and services,2026-02,8.2
-HSI_M,9,65,Miscellaneous goods and services,2026-03,10.0
-HSI_M,9,65,Miscellaneous goods and services,2026-04,8.9
-HSI_M,9,65,Miscellaneous goods and services,2026-05,9.7
-HSI_M,9,65,Miscellaneous goods and services,2026-06,8.1
-HSI_M,9,65,Miscellaneous goods and services,2026-07,7.8
-HSI_M,9,65,Miscellaneous goods and services,2026-08,7.4
-HSI_M,9,65,Miscellaneous goods and services,2026-09,7.7
-HSI_M,9,65,Miscellaneous goods and services,2026-10,5.4
-HSI_M,9,TOT,Total,2023-10,3.5
-HSI_M,9,TOT,Total,2023-11,4.7
-HSI_M,9,TOT,Total,2023-12,3.7
-HSI_M,9,TOT,Total,2024-01,4.0
-HSI_M,9,TOT,Total,2024-02,3.4
-HSI_M,9,TOT,Total,2024-03,3.1
-HSI_M,9,TOT,Total,2024-04,2.5
-HSI_M,9,TOT,Total,2024-05,2.6
-HSI_M,9,TOT,Total,2024-06,2.8
-HSI_M,9,TOT,Total,2024-07,2.3
-HSI_M,9,TOT,Total,2024-08,2.4
-HSI_M,9,TOT,Total,2024-09,0.8
-HSI_M,9,TOT,Total,2024-10,3.0
-HSI_M,9,TOT,Total,2024-11,2.9
-HSI_M,9,TOT,Total,2024-12,4.1
-HSI_M,9,TOT,Total,2025-01,3.0
-HSI_M,9,TOT,Total,2025-02,3.6
-HSI_M,9,TOT,Total,2025-03,4.3
-HSI_M,9,TOT,Total,2025-04,3.8
-HSI_M,9,TOT,Total,2025-05,4.8
-HSI_M,9,TOT,Total,2025-06,4.9
-HSI_M,9,TOT,Total,2025-07,5.5
-HSI_M,9,TOT,Total,2025-08,4.7
-HSI_M,9,TOT,Total,2025-09,5.3
-HSI_M,9,TOT,Total,2025-10,5.5
-HSI_M,9,TOT,Total,2025-11,6.0
-HSI_M,9,TOT,Total,2025-12,5.0
-HSI_M,9,TOT,Total,2026-01,4.7
-HSI_M,9,TOT,Total,2026-02,4.7
-HSI_M,9,TOT,Total,2026-03,6.4
-HSI_M,9,TOT,Total,2026-04,5.3
-HSI_M,9,TOT,Total,2026-05,5.4
-HSI_M,9,TOT,Total,2026-06,6.1
-HSI_M,9,TOT,Total,2026-07,6.9
-HSI_M,9,TOT,Total,2026-08,6.6
-HSI_M,9,TOT,Total,2026-09,6.8
-HSI_M,9,TOT,Total,2026-10,5.4
-HSI_M,8,1,Goods,2026-08,0.2
-HSI_M,8,1,Goods,2026-09,0.1
-HSI_M,8,1,Goods,2026-10,0.2
 HSI_M,8,10,Food,2026-08,-0.5
 HSI_M,8,10,Food,2026-09,0.0
 HSI_M,8,10,Food,2026-10,0.0
 HSI_M,8,15,Alcoholic beverages and tobacco,2026-08,-1.3
 HSI_M,8,15,Alcoholic beverages and tobacco,2026-09,-0.6
 HSI_M,8,15,Alcoholic beverages and tobacco,2026-10,0.5
-HSI_M,8,2,Services,2026-08,-0.3
-HSI_M,8,2,Services,2026-09,1.0
-HSI_M,8,2,Services,2026-10,-0.1
 HSI_M,8,20,Clothing and footwear,2026-08,-1.2
 HSI_M,8,20,Clothing and footwear,2026-09,-0.1
 HSI_M,8,20,Clothing and footwear,2026-10,-0.2
-HSI_M,8,3,Discretionary,2026-08,-0.5
-HSI_M,8,3,Discretionary,2026-09,0.3
-HSI_M,8,3,Discretionary,2026-10,0.0
 HSI_M,8,30,Furnishings and household equipment,2026-08,-0.8
 HSI_M,8,30,Furnishings and household equipment,2026-09,-0.3
 HSI_M,8,30,Furnishings and household equipment,2026-10,-0.3
 HSI_M,8,35,Health,2026-08,-0.7
 HSI_M,8,35,Health,2026-09,1.4
 HSI_M,8,35,Health,2026-10,-0.1
-HSI_M,8,4,Non Discretionary,2026-08,0.7
-HSI_M,8,4,Non Discretionary,2026-09,1.1
-HSI_M,8,4,Non Discretionary,2026-10,0.1
 HSI_M,8,40,Transport,2026-08,2.4
 HSI_M,8,40,Transport,2026-09,1.0
 HSI_M,8,40,Transport,2026-10,-0.5
@@ -1077,6 +178,34 @@ HSI_M,8,65,Miscellaneous goods and services,2026-10,-0.4
 HSI_M,8,TOT,Total,2026-08,-0.1
 HSI_M,8,TOT,Total,2026-09,0.5
 HSI_M,8,TOT,Total,2026-10,0.1
+HSI_M,9,1,Goods,2026-09,6.7
+HSI_M,9,1,Goods,2026-10,5.1
+HSI_M,9,10,Food,2026-09,4.3
+HSI_M,9,10,Food,2026-10,3.4
+HSI_M,9,15,Alcoholic beverages and tobacco,2026-09,1.9
+HSI_M,9,15,Alcoholic beverages and tobacco,2026-10,1.6
+HSI_M,9,2,Services,2026-09,6.9
+HSI_M,9,2,Services,2026-10,5.8
+HSI_M,9,20,Clothing and footwear,2026-09,4.5
+HSI_M,9,20,Clothing and footwear,2026-10,0.2
+HSI_M,9,3,Discretionary,2026-09,7.0
+HSI_M,9,3,Discretionary,2026-10,5.3
+HSI_M,9,30,Furnishings and household equipment,2026-09,3.5
+HSI_M,9,30,Furnishings and household equipment,2026-10,0.4
+HSI_M,9,35,Health,2026-09,5.0
+HSI_M,9,35,Health,2026-10,4.2
+HSI_M,9,4,Non Discretionary,2026-09,6.5
+HSI_M,9,4,Non Discretionary,2026-10,5.7
+HSI_M,9,40,Transport,2026-09,11.7
+HSI_M,9,40,Transport,2026-10,10.2
+HSI_M,9,50,Recreation and culture,2026-09,8.1
+HSI_M,9,50,Recreation and culture,2026-10,9.3
+HSI_M,9,60,"Hotels, cafes and restaurants",2026-09,6.9
+HSI_M,9,60,"Hotels, cafes and restaurants",2026-10,4.0
+HSI_M,9,65,Miscellaneous goods and services,2026-09,7.7
+HSI_M,9,65,Miscellaneous goods and services,2026-10,5.4
+HSI_M,9,TOT,Total,2026-09,6.8
+HSI_M,9,TOT,Total,2026-10,5.4
 HSI_Q,7,10,Food,2026-Q3,36523.6
 HSI_Q,7,15,Alcoholic beverages and tobacco,2026-Q3,8122.2
 HSI_Q,7,20,Clothing and footwear,2026-Q3,13249.7
@@ -1107,5 +236,3 @@ HSI_Q,9,50,Recreation and culture,2026-Q3,4.5
 HSI_Q,9,60,"Hotels, cafes and restaurants",2026-Q3,2.4
 HSI_Q,9,65,Miscellaneous goods and services,2026-Q3,3.5
 HSI_Q,9,TOT,Total,2026-Q3,3.2
-CPI,3,10001,All groups CPI,2026-02,3.7
-CPI,3,20001,Food and non-alcoholic beverages,2026-02,3.1
