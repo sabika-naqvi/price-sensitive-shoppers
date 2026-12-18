@@ -375,8 +375,7 @@ SHEETS = [
           tooltip=["cnt:household"], filters=["shopper_type", "sensitivity_group", "income"]),
     Sheet("Every household", "Each dot is one household", "households", ["axis:home_brand_share"],
           ["axis:discount_share"], "Circle", "shopper_type",
-          tooltip=["household", "axis:score", "axis:trips_per_week", "axis:basket_value", "axis:yearly_spend", "income"],
-          filters=["shopper_type", "sensitivity_group", "income"], aggregate=False),
+          filters=["shopper_type", "sensitivity_group", "income"], aggregate=False),  # extra tooltip fields came up invalid in Tableau
     Sheet("Redeemers reached", "Share of redeemers reached, best prospects first", "redeemers_reached",
           ["sum:redeemers_reached"], ["axis:households_sent"], "Line", "approach"),
     Sheet("Model comparison", "Share of the top 10% who redeemed, by approach", "model_results", ["approach"],
