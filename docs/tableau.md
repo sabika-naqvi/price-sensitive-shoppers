@@ -16,6 +16,8 @@
 3. Turn on **Show sheets as tabs** so readers can move between the dashboards.
 4. Put the link in the README.
 
+The dashboards are 1,000 pixels wide so they fit a laptop browser window. The worksheets are hidden, so the tabs show only the four dashboards.
+
 Everything on Tableau Public can be seen and downloaded by anyone. That is fine here: the data is public, and households are identified only by the number in the original dataset.
 
 ## Rebuild it
@@ -34,8 +36,8 @@ The workbook is written in the 2023.3 workbook format (version 18.1), which newe
 | Shopper types | `segment_facts` | Fact | Shopper type | none, Value on Label |
 | Households by type | `households` | Count of Household | Shopper type | Shopper type |
 | Average score by income | `households` | Average of Price sensitivity score | Household income | none |
-| Every household | `households` | Share of spending on discount | Share of spending on home brand | Shopper type, Household on Detail |
+| Every household | `households` | Share of spending on discount | Share of spending on home brand | Shopper type, with Analysis > Aggregate Measures turned off |
 | Redeemers reached | `redeemers_reached` | Households sent the campaign (continuous) | Redeemers reached | Approach |
 | Model comparison | `model_results` | Redeemed in top 10% | Approach | Type |
 | Food spending and prices | `australia_food` | Month | Change from a year earlier | Series |
-| Spending by category | `australia_categories` | Change from a year earlier | Category | Highlight, with Measure as a filter |
+| Spending by category | `australia_categories` | Measure, Change from a year earlier | Category, sorted by Order | Highlight |

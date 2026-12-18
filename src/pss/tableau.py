@@ -119,11 +119,14 @@ def tables() -> dict[str, pd.DataFrame]:
     out["australia_food"] = food.assign(month=food.month + "-01", growth=food.growth / 100)
 
     cats = load("australia_categories")
-    quarter = cats.amount_quarter.iloc[0].replace("2026-Q3", "September quarter 2026")
+    year, q = cats.amount_quarter.iloc[0].split("-Q")
+    quarter = f"{['Mar', 'Jun', 'Sep', 'Dec'][int(q) - 1]} qtr {year}"
     cats = cats.rename(columns={"spending_change_pct": f"Dollars spent, {latest_month}",
                                 "amount_bought_change_pct": f"Amount bought, {quarter}"})
     cats["category"] = cats.category.replace("Total", "All spending")
-    cats = cats.melt("category", [c for c in cats if c[:6] in ("Dollar", "Amount")], "measure", "change")
+    rank = cats[f"Dollars spent, {latest_month}"].rank(ascending=False, method="first").astype(int)
+    cats = cats.assign(order=rank)
+    cats = cats.melt(["category", "order"], [c for c in cats if c[:6] in ("Dollar", "Amount")], "measure", "change")
     out["australia_categories"] = cats.assign(
         change=cats.change / 100,
         highlight=cats.category.map({"Food": "Food"}).fillna("Other categories"))
@@ -253,6 +256,8 @@ class Sheet:
     hide_axis: list[str] = field(default_factory=list)
     hide_headers: list[str] = field(default_factory=list)
     big_number: bool = False
+    aggregate: bool = True                                          # False: one mark per row (a scatter of households)
+    axis_titles: dict[str, str] = field(default_factory=dict)       # field -> axis title
 
 
 def parse(spec: str) -> tuple[str, str]:
@@ -310,11 +315,11 @@ def worksheet_xml(s: Sheet, df: pd.DataFrame) -> str:
                  f"<run fontcolor='{SOFT}' fontsize='9'>&lt;{ref('note')}&gt;</run></formatted-text></customized-label>")
     marks = "".join(f"<format attr='{a}' value='{v}' />" for a, v in (
         ("mark-labels-show", "true" if s.label else "false"), ("mark-labels-cull", "false" if s.label else "true")))
-    if s.mark == "Circle":
-        marks += "<format attr='mark-transparency' value='150' />"
     axis = "".join(f"<format attr='display' class='0' field='{ref(a)}' scope='{'rows' if a in s.rows else 'cols'}' "
                    "value='false' />" for a in s.hide_axis)
     header = "".join(f"<format attr='display' field='{ref(h)}' value='false' />" for h in s.hide_headers)
+    axis += "".join(f"<format attr='title' class='0' field='{ref(a)}' scope='{'rows' if a in s.rows else 'cols'}' "
+                    f"value='{esc(t)}' />" for a, t in s.axis_titles.items())
     style = (f"<style-rule element='axis'>{axis}</style-rule>" if axis else "") + \
             (f"<style-rule element='label'>{header}</style-rule>" if header else "") + \
             "<style-rule element='worksheet'><format attr='display-field-labels' scope='cols' value='false' />" \
@@ -329,7 +334,7 @@ def worksheet_xml(s: Sheet, df: pd.DataFrame) -> str:
           <datasources><datasource caption='{esc(s.table.replace("_", " ").capitalize())}' name='{ds}' /></datasources>
           <datasource-dependencies datasource='{ds}'>{columns}{"".join(instance_xml(u) for u in used)}</datasource-dependencies>
           {filters}{sorts}{slices}
-          <aggregation value='true' />
+          <aggregation value='{"true" if s.aggregate else "false"}' />
         </view>
         <style>{style}</style>
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
@@ -368,20 +373,20 @@ SHEETS = [
     Sheet("Average score by income", "Average price sensitivity score by income", "households", ["income"],
           ["avg:score"], "Bar", None, "avg:score", sorts=[("income", "avg:income_order ASC")], hide_axis=["avg:score"],
           tooltip=["cnt:household"], filters=["shopper_type", "sensitivity_group", "income"]),
-    Sheet("Every household", "Each dot is one household", "households", ["avg:home_brand_share"],
-          ["avg:discount_share"], "Circle", "shopper_type", detail=["household"],
-          tooltip=["avg:score", "avg:trips_per_week", "avg:basket_value", "sum:yearly_spend", "income"],
-          filters=["shopper_type", "sensitivity_group", "income"]),
+    Sheet("Every household", "Each dot is one household", "households", ["axis:home_brand_share"],
+          ["axis:discount_share"], "Circle", "shopper_type",
+          tooltip=["household", "axis:score", "axis:trips_per_week", "axis:basket_value", "axis:yearly_spend", "income"],
+          filters=["shopper_type", "sensitivity_group", "income"], aggregate=False),
     Sheet("Redeemers reached", "Share of redeemers reached, best prospects first", "redeemers_reached",
           ["sum:redeemers_reached"], ["axis:households_sent"], "Line", "approach"),
     Sheet("Model comparison", "Share of the top 10% who redeemed, by approach", "model_results", ["approach"],
           ["sum:redeemed_in_top_10"], "Bar", "chosen", "sum:redeemed_in_top_10", sorts=[("approach", "sum:order ASC")],
           tooltip=["sum:auc", "sum:auc_low", "sum:auc_high"], hide_axis=["sum:redeemed_in_top_10"]),
     Sheet("Food spending and prices", "Food spending growth has fallen to the pace of food prices", "australia_food",
-          ["sum:growth"], ["tmn:month"], "Line", "series"),
-    Sheet("Spending by category", "Change from a year earlier by category", "australia_categories", ["category"],
-          ["sum:change"], "Bar", "highlight", "sum:change", sorts=[("category", "sum:change DESC")],
-          only=("measure", ""), hide_axis=["sum:change"]),
+          ["sum:growth"], ["tmn:month"], "Line", "series", axis_titles={"tmn:month": "Month"}),
+    Sheet("Spending by category", "Change from a year earlier by category, largest dollar rise first",
+          "australia_categories", ["category"], ["measure", "sum:change"], "Bar", "highlight", "sum:change",
+          sorts=[("category", "avg:order ASC")], hide_axis=["sum:change"]),
 ]
 
 
@@ -412,7 +417,7 @@ def text(runs: list[tuple[str, int, bool, str]]) -> str:
     return f"<formatted-text>{body}</formatted-text>"
 
 
-WIDTH = 1200
+WIDTH = 1000  # fits a laptop browser window on Tableau Public
 NOTE = ("Shopper data: The Complete Journey, one US supermarket chain, 2017. Patterns to test in Australia, "
         "not measurements of Australian shoppers.")
 ABS_NOTE = ("Source: Australian Bureau of Statistics, Monthly Household Spending Indicator and Consumer Price Index. "
@@ -428,30 +433,31 @@ def control(kind: str, sheet: str, name: str) -> tuple:
 
 
 DASHBOARDS = [
-    ("Who responds", 1000, "Who responds to supermarket specials",
+    ("Who responds", 1070, "Who responds to supermarket specials",
      "The most price-sensitive third of households responds almost three times as much to a lower price.", NOTE, [
          (150, [(1.0, leaf("Headline numbers"))]),
-         (250, [(0.46, leaf("Price response")), (0.40, leaf("Promotion channel")),
-                (0.14, control("color", "Promotion channel", "group"))]),
-         (450, [(0.40, leaf("Discounts and spending")), (0.60, leaf("Shopper types"))])]),
-    ("Explore the households", 860, "Explore the households",
-     "Use the filters to compare shopper types, sensitivity groups and incomes. Select a bar to highlight its households.",
-     NOTE, [
-         (90, [(1 / 3, control("filter", "Every household", "shopper_type")),
-               (1 / 3, control("filter", "Every household", "sensitivity_group")),
-               (1 / 3, control("filter", "Every household", "income"))]),
-         (620, [(0.36, ("stack", ["Households by type", "Average score by income"])),
-                (0.64, leaf("Every household"))])]),
+         (250, [(0.44, leaf("Price response")), (0.42, leaf("Promotion channel")),
+                (0.14, ("controls", [("color", "Promotion channel", "group")]))]),
+         (290, [(0.84, leaf("Discounts and spending")),
+                (0.16, ("controls", [("color", "Discounts and spending", "measure")]))]),
+         (230, [(1.0, leaf("Shopper types"))])]),
+    ("Explore the households", 770, "Explore the households",
+     "Use the filters on the right to compare shopper types, sensitivity groups and incomes. "
+     "Select a bar to highlight its households.", NOTE, [
+         (620, [(0.38, ("stack", ["Households by type", "Average score by income"])),
+                (0.44, leaf("Every household")),
+                (0.18, ("controls", [("filter", "Households by type", "shopper_type"),
+                                     ("filter", "Households by type", "sensitivity_group"),
+                                     ("filter", "Households by type", "income")]))])]),
     ("Predict coupon use", 700, "Coupon use can be predicted before a campaign goes out",
      "Tested on seven campaigns, October to December, that the model had never seen.", NOTE, [
-         (550, [(0.46, leaf("Redeemers reached")), (0.14, control("color", "Redeemers reached", "approach")),
+         (550, [(0.46, leaf("Redeemers reached")), (0.14, ("controls", [("color", "Redeemers reached", "approach")])),
                 (0.40, leaf("Model comparison"))])]),
-    ("Australia", 760, "What is changing in Australia",
+    ("Australia", 790, "What is changing in Australia",
      "Change from a year earlier. Amount bought removes the effect of price changes.", ABS_NOTE, [
-         (610, [(0.46, leaf("Food spending and prices")),
-                (0.14, ("controls", [("color", "Food spending and prices", "series"),
-                                     ("filter", "Spending by category", "measure")])),
-                (0.40, leaf("Spending by category"))])]),
+         (300, [(0.84, leaf("Food spending and prices")),
+                (0.16, ("controls", [("color", "Food spending and prices", "series")]))]),
+         (340, [(1.0, leaf("Spending by category"))])]),
 ]
 
 
@@ -473,8 +479,7 @@ def dashboard_xml(name: str, height: int, title: str, subtitle: str, note: str, 
     def control_attrs(kind: str, sheet: str, column: str) -> str:
         param = f"[{source_name(table_of[sheet])}].[none:{column}:nk]"
         if kind == "filter":
-            mode = "radiolist" if column == "measure" else "checkdropdown"
-            return f"mode='{mode}' name='{esc(sheet)}' param='{param}' type-v2='filter'"
+            return f"mode='checkdropdown' name='{esc(sheet)}' param='{param}' type-v2='filter'"
         return f"name='{esc(sheet)}' pane-specification-id='0' param='{param}' type-v2='color'"
 
     blocks = [z.zone(0, 0, WIDTH, 76, "type-v2='text'", text([
@@ -611,8 +616,6 @@ def write_hyper(df: pd.DataFrame, path) -> int:
 
 def run() -> None:
     data = tables()
-    chosen = next(m for m in data["australia_categories"].measure.unique() if m.startswith("Dollars"))
-    next(s for s in SHEETS if s.name == "Spending by category").only = ("measure", chosen)
     (OUT / "data").mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(OUT / WORKBOOK, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("price_sensitive_shoppers.twb", workbook_xml(data))
