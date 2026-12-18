@@ -75,3 +75,14 @@ def test_tableau_public_can_open_it(package, workbook):
     manifest = {child.tag for child in workbook.find("document-format-change-manifest")}
     # simple-id is only read when the manifest says the workbook tracks sheet and window identifiers
     assert {"SheetIdentifierTracking", "WindowsPersistSimpleIdentifiers"} <= manifest
+
+
+def test_every_dashboard_has_the_same_size(workbook):
+    """Tableau Public shows every tab in one frame, so a taller dashboard gets its bottom cut off."""
+    sizes = {(d.find("size").get("maxwidth"), d.find("size").get("maxheight")) for d in workbook.iter("dashboard")}
+    assert len(sizes) == 1
+
+
+def test_category_labels_fit(package):
+    categories = pd.read_csv(io.BytesIO(package["Data/pss/australia_categories.csv"])).category
+    assert categories.str.len().max() <= 24

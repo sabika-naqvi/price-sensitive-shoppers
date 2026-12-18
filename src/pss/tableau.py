@@ -52,6 +52,12 @@ def ordered(df: pd.DataFrame, column: str, values: list[str], name: str) -> pd.D
     return df.assign(**{name: df[column].map({v: i for i, v in enumerate(values, 1)})})
 
 
+SHORT_CATEGORIES = {  # Tableau cuts longer row labels short
+    "Total": "All spending", "Miscellaneous goods and services": "Other goods and services",
+    "Hotels, cafes and restaurants": "Cafes and restaurants", "Alcoholic beverages and tobacco": "Alcohol and tobacco",
+    "Furnishings and household equipment": "Furnishings", "Recreation and culture": "Recreation"}
+
+
 def tables() -> dict[str, pd.DataFrame]:
     tiers = list(TIER_COLOURS)
     price, seg, model = load("price_response"), load("segments"), load("model_results")
@@ -123,7 +129,7 @@ def tables() -> dict[str, pd.DataFrame]:
     quarter = f"{['Mar', 'Jun', 'Sep', 'Dec'][int(q) - 1]} qtr {year}"
     cats = cats.rename(columns={"spending_change_pct": f"Dollars spent, {latest_month}",
                                 "amount_bought_change_pct": f"Amount bought, {quarter}"})
-    cats["category"] = cats.category.replace("Total", "All spending")
+    cats["category"] = cats.category.replace(SHORT_CATEGORIES)
     rank = cats[f"Dollars spent, {latest_month}"].rank(ascending=False, method="first").astype(int)
     cats = cats.assign(order=rank)
     cats = cats.melt(["category", "order"], [c for c in cats if c[:6] in ("Dollar", "Amount")], "measure", "change")
@@ -431,32 +437,34 @@ def control(kind: str, sheet: str, name: str) -> tuple:
     return (kind, sheet, name)
 
 
+HEIGHT = 950  # one height for every dashboard: Tableau Public shows all tabs in a frame of one size
+
 DASHBOARDS = [
-    ("Who responds", 1070, "Who responds to supermarket specials",
+    ("Who responds", HEIGHT, "Who responds to supermarket specials",
      "The most price-sensitive third of households responds almost three times as much to a lower price.", NOTE, [
-         (150, [(1.0, leaf("Headline numbers"))]),
-         (250, [(0.44, leaf("Price response")), (0.42, leaf("Promotion channel")),
+         (130, [(1.0, leaf("Headline numbers"))]),
+         (220, [(0.44, leaf("Price response")), (0.42, leaf("Promotion channel")),
                 (0.14, ("controls", [("color", "Promotion channel", "group")]))]),
-         (290, [(0.84, leaf("Discounts and spending")),
+         (250, [(0.84, leaf("Discounts and spending")),
                 (0.16, ("controls", [("color", "Discounts and spending", "measure")]))]),
-         (230, [(1.0, leaf("Shopper types"))])]),
-    ("Explore the households", 770, "Explore the households",
+         (200, [(1.0, leaf("Shopper types"))])]),
+    ("Explore the households", HEIGHT, "Explore the households",
      "Use the filters on the right to compare shopper types, sensitivity groups and incomes. "
      "Select a bar to highlight its households.", NOTE, [
-         (620, [(0.38, ("stack", ["Households by type", "Average score by income"])),
+         (800, [(0.38, ("stack", ["Households by type", "Average score by income"])),
                 (0.44, leaf("Every household")),
                 (0.18, ("controls", [("filter", "Households by type", "shopper_type"),
                                      ("filter", "Households by type", "sensitivity_group"),
                                      ("filter", "Households by type", "income")]))])]),
-    ("Predict coupon use", 700, "Coupon use can be predicted before a campaign goes out",
+    ("Predict coupon use", HEIGHT, "Coupon use can be predicted before a campaign goes out",
      "Tested on seven campaigns, October to December, that the model had never seen.", NOTE, [
-         (550, [(0.46, leaf("Redeemers reached")), (0.14, ("controls", [("color", "Redeemers reached", "approach")])),
+         (800, [(0.46, leaf("Redeemers reached")), (0.14, ("controls", [("color", "Redeemers reached", "approach")])),
                 (0.40, leaf("Model comparison"))])]),
-    ("Australia", 790, "What is changing in Australia",
+    ("Australia", HEIGHT, "What is changing in Australia",
      "Change from a year earlier. Amount bought removes the effect of price changes.", ABS_NOTE, [
-         (300, [(0.84, leaf("Food spending and prices")),
+         (370, [(0.84, leaf("Food spending and prices")),
                 (0.16, ("controls", [("color", "Food spending and prices", "series")]))]),
-         (340, [(1.0, leaf("Spending by category"))])]),
+         (430, [(1.0, leaf("Spending by category"))])]),
 ]
 
 
